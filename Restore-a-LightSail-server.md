@@ -1,4 +1,4 @@
-# Steps to restore a production server from snapshots
+# Steps to restore a LightSail production server from snapshots
 
 1. Put a maintenance page for the server(capacitor.culturecreates.com).
     1. Login to Heroku
