@@ -1,12 +1,12 @@
 # Steps to restore Capacitor server code and data from snapshots
 
-1. Put a maintenance page for the server(capacitor.culturecreates.com).
+1. Put a maintenance page for the Capacitor front-end (capacitor.culturecreates.com) running on Heroku.
     1. Login to Heroku
     1. Select “capacitor-frontend” App
     1. Click on the settings tab
     1. Toggle on Maintenance Mode
 1. Login to Lightsail
-1. Select the instance(production_server*) which needs to be restored from snapshots.
+1. Select the instance (production_server*) which needs to be restored from snapshots.
 1. Choose the 'Snapshots' tab to view the list of snapshots.
 1. Select the snapshot to restore from the list of snapshots.
 1. Click on the menu button (3 dots) of the selected snap shot and clickon 'Create new instance' from the list of dropdowns.
