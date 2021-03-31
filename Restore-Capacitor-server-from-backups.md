@@ -1,4 +1,4 @@
-# Steps to restore a LightSail production server from snapshots
+# Steps to restore Capacitor server code and data from snapshots
 
 1. Put a maintenance page for the server(capacitor.culturecreates.com).
     1. Login to Heroku
@@ -15,7 +15,7 @@
 1. Click on "Create Instance" button at the bottom ofthe page.
 1. The above step will create a new instance and redirects to the lightsail homepage. (Waitfor a few seconds for the new instance.)
 1. Attach static IP of previous production instanceto the new instance.
-   1. On Lightsail home page(https://lightsail.aws.amazon.com/)choose Networking tab.
+   1. On Lightsail home page (https://lightsail.aws.amazon.com/) choose Networking tab.
    1. From the list of static IPs, choose the staticIP attached to the previous instance.
    1. Detach the static IP from the previous production instance by clicking on "Detach" option.
    1. Attach the static IP to the new production server by selecting the instance name from the dropdown under "Attach to an instance".
