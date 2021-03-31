@@ -2,5 +2,5 @@
 This is a public Wiki site so please make sure there is nothing risky stored here.
 
 ## Hosting
-Overview (https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview)
+[Overview](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview)
 
