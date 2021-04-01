@@ -6,10 +6,12 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 ## Artsdata Platform
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
-| GraphDB - triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://3.97.145.197:7200) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
-| Artsdata API - Back end | | | | |
-| Artsdata - Website | | | | |
-| Artsdata Data Model - Docs | | | | |
+| Artsdata - Website |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | | |
+| Artsdata Data Model - Docs | [artsdata-data-model](https://github.com/culturecreates/artsdata-data-model) | | | |
+| GraphDB - Triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://3.97.145.197:7200) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
+| Artsdata API - Back end |[artsdata-api](https://github.com/culturecreates/artsdata-api) | | | |
+| IIIF Image Server - Back end | [footlight-iiif](https://github.com/culturecreates/footlight-iiif) | | | |
+
 
 
 ## Data Providers
@@ -22,6 +24,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | Footlight - Back end | | | | |
 | Wringer - Back end | | | | |
 | Data-to-RDF Plugin - Google sheets  | | | | |
+| Huginn - Agents | | | | |
 
 
 ## Data Consumers
