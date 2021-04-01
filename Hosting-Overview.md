@@ -8,6 +8,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | -- | -- | -- | -- | -- | 
 | Artsdata - Website |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | | |
 | Artsdata Data Model - Docs | [artsdata-data-model](https://github.com/culturecreates/artsdata-data-model) | | | |
+| Artsdata Ontology - Website | | | | 
 | GraphDB - Triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://3.97.145.197:7200) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
 | Artsdata API - Back end |[artsdata-api](https://github.com/culturecreates/artsdata-api) | | | |
 | IIIF Image Server - Back end | [footlight-iiif](https://github.com/culturecreates/footlight-iiif) | | | |
@@ -22,6 +23,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | Footlight - Front end | | | | |
 | Footlight CAPACOA - Front end || | | | |
 | Footlight - Back end | | | | |
+| Footlight code snippet - Lambda | | | |
 | Wringer - Back end | | | | |
 | Data-to-RDF Plugin - Google sheets  | | | | |
 | Huginn - Agents | | | | |
