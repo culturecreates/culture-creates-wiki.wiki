@@ -8,7 +8,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | -- | -- | -- | -- | -- | 
 | Artsdata - Website |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | | [kg.artsdata.ca](http://kg.artsdata.ca) @Heroku |
 | Artsdata Data Model - Docs | [artsdata-data-model](https://github.com/culturecreates/artsdata-data-model) | | Auto-deploy| [culturecreates.github.io](https://culturecreates.github.io/artsdata-data-model/) @GitHub Pages|
-| Artsdata Ontology - Temporary | | | | [ontology.artsdata.ca](http://ontology.artsdata.ca/Performance) @S3 | 
+| Artsdata Ontology - Temporary |[ldfi-ontology](https://gitlab.com/linked-digital-future/ldfi-ontology) | | | [ontology.artsdata.ca](http://ontology.artsdata.ca/Performance) @S3 | 
 | GraphDB - Triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://3.97.145.197:7200) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
 | Artsdata API - Back end |[artsdata-api](https://github.com/culturecreates/artsdata-api) | | | [api.artsdata.ca](http://api.artsdata.ca) @Heroku  |
 | IIIF Image Server - Back end | [footlight-iiif](https://github.com/culturecreates/footlight-iiif) | | | |
@@ -20,12 +20,12 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | -- | -- | -- | -- | -- | 
 | Capacitor - Front end |  [capacitor-app](https://github.com/culturecreates/capacitor-app) |  :4200 | (http://3.97.145.197:4200) @Lightsail | [capacitor.culturecreates.com](capacitor.culturecreates.com) @Heroku |
 | Capacitor - Back end | [capacitor-api](https://github.com/culturecreates/capacitor-api) | :3000 | (http://3.97.145.197:3000) @Lightsail | [api.capacitor.culturecreates.com](api.capacitor.culturecreates.com) @Lightsail |
-| Footlight - Front end | | | | |
-| Footlight CAPACOA - Front end || | | | |
-| Footlight - Back end | | | | |
+| Footlight - Front end |[artsdata-console](https://gitlab.com/culture-creates/artsdata-console) | | | |
+| Footlight CAPACOA - Front end |[footlight-console](https://gitlab.com/linked-digital-future/footlight-console)| | | | |
+| Footlight - Back end |[footlight-condenser](https://gitlab.com/culture-creates/footlight-condenser) | | | |
 | Footlight code snippet - Lambda | | | |
-| Wringer - Back end | | | | |
-| Data-to-RDF Plugin - Google sheets  | | | | |
+| Wringer - Back end | [footlight-wringer](https://bitbucket.org/culturecreates/footlight-wringer/)| | | |
+| Data-to-RDF Plugin - Google sheets  |[data-to-rdf](https://gitlab.com/culture-creates/data-to-rdf) | | | |
 | Huginn - Agents | | | | |
 
 
@@ -33,9 +33,15 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Culture In-Time  | | | | |
+| Culture Porter - Mobile App | [culture-app](https://bitbucket.org/culturecreates/culture-app) |||
+| ArtBi - Curated Events | [culture-porter](https://bitbucket.org/culturecreates/culture-porter) |||
 
 
 ## Other 
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Culture Creates - Wordpress |  | | | [www.culturecreates.com](http://www.culturecreates.com) @Lightsail |
+| Named Entity Extraction - R&D | [gradiant-ai-ner](https://gitlab.com/culture-creates/gradiant-ai-ner) |||
+| NAC Chat Bot - DialogAI | [nac-bot-fulfillment](https://bitbucket.org/culturecreates/nac-bot-fulfillment/)
+| NAC Chat Bot - Integration Tests | [nac-chat-bot-integration-tests](https://gitlab.com/culture-creates/nac-chat-bot-integration-tests) |||
+
