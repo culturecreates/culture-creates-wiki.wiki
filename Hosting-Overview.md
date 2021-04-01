@@ -34,7 +34,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | -- | -- | -- | -- | -- | 
 | Culture In-Time  |[culture-intime](https://github.com/culturecreates/Culture-inTime)| | | |
 | Culture Porter - Mobile App | [culture-app](https://bitbucket.org/culturecreates/culture-app) |||
-| ArtBi - Curated Events | [culture-porter](https://bitbucket.org/culturecreates/culture-porter) |||
+| Artbi - Curated Events | [culture-porter](https://bitbucket.org/culturecreates/culture-porter) |||
 
 
 ## Other 
