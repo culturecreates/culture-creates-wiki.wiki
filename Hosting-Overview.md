@@ -35,13 +35,13 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | Culture In-Time  |[culture-intime](https://github.com/culturecreates/Culture-inTime)| | | |
 | Culture Porter - Mobile App | [culture-app](https://bitbucket.org/culturecreates/culture-app) |||
 | Artbi - Curated Events | [culture-porter](https://bitbucket.org/culturecreates/culture-porter) |||
-
+| NAC Chat Bot - DialogAI | [nac-bot-fulfillment](https://bitbucket.org/culturecreates/nac-bot-fulfillment/)
 
 ## Other 
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Culture Creates - Wordpress |  | | | [www.culturecreates.com](http://www.culturecreates.com) @Lightsail |
 | Named Entity Extraction - R&D | [gradiant-ai-ner](https://gitlab.com/culture-creates/gradiant-ai-ner) |||
-| NAC Chat Bot - DialogAI | [nac-bot-fulfillment](https://bitbucket.org/culturecreates/nac-bot-fulfillment/)
+
 | NAC Chat Bot - Integration Tests | [nac-chat-bot-integration-tests](https://gitlab.com/culture-creates/nac-chat-bot-integration-tests) |||
 
