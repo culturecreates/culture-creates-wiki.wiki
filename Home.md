@@ -5,4 +5,4 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 [Overview](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview)
 
 ## Monitoring
-[Footlight]
+[Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Monitoring-Footlight#footlight-monitoring)
