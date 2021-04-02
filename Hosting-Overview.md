@@ -42,6 +42,5 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | -- | -- | -- | -- | -- | 
 | Culture Creates - Wordpress |  | | | [www.culturecreates.com](http://www.culturecreates.com) @Lightsail |
 | Named Entity Extraction - R&D | [gradiant-ai-ner](https://gitlab.com/culture-creates/gradiant-ai-ner) |||
-
 | NAC Chat Bot - Integration Tests | [nac-chat-bot-integration-tests](https://gitlab.com/culture-creates/nac-chat-bot-integration-tests) |||
 
