@@ -13,9 +13,9 @@
 1. Create a temporary database. Without a database other than the target database we cannot delete the target database.
    `docker exec -it postgres-container-id psql -U user-name -d target-database-name -c "CREATE DATABASE TEMP;"`
 2. Drop the target database.
-   `docker exec -it postgres-container-id psql -U user-name -d TEMP -c "DROP DATABASE target-database-name;”`
+   `docker exec -it postgres-container-id psql -U user-name -d temp -c "DROP DATABASE target-database-name;”`
 3. Create a database with the same target-database-name.
-   `docker exec -it postgres-container-id psql -U user-name -d TEMP -c "CREATE DATABASE target-database-name;”`
+   `docker exec -it postgres-container-id psql -U user-name -d temp -c "CREATE DATABASE target-database-name;”`
 4. Drop the 'TEMP' database.
    `docker exec -it postgres-container-id psql -U user-name -d target-database-name -c "DROP DATABASE TEMP;”`
 5. Restore the dump to the newly created database.
