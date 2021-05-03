@@ -6,7 +6,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 ## Artsdata Platform
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
-| Artsdata - Website |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | (https://artsdata-trifid-staging.herokuapp.com) | [kg.artsdata.ca](http://kg.artsdata.ca) @Heroku |
+| Artsdata - Website |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | [artsdata-trifid-staging](https://artsdata-trifid-staging.herokuapp.com) | [kg.artsdata.ca](http://kg.artsdata.ca) @Heroku |
 | Artsdata Data Model - Docs | [artsdata-data-model](https://github.com/culturecreates/artsdata-data-model) | | Auto-deploy| [culturecreates.github.io](https://culturecreates.github.io/artsdata-data-model/) @GitHub Pages|
 | Artsdata Ontology - Temporary |[ldfi-ontology](https://gitlab.com/linked-digital-future/ldfi-ontology) | | | [ontology.artsdata.ca](http://ontology.artsdata.ca/Performance) @S3 | 
 | GraphDB - Triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://3.97.145.197:7200) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
