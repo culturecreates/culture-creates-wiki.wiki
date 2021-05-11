@@ -96,7 +96,16 @@ Check the config
 
 GraphDB
 =======
+ Setup accounts using existing passwords so the applications will be able to continue working:
+1. artsdata-api
+1. ldfi-aip
 
+Applications using these users include:
+- Data-to-RDF plugin for Google Sheets (should be switched to Artsdata Databus)
+- LDFI - [Gregory's Sample Data Implementation](https://docs.google.com/spreadsheets/d/1itkgiLM3U0bn7WVVLNZWd2gH8hBptLK5rn_0tBMKgPo/edit#gid=1867189993)
+- Footlight Wringer (should be removed)
+- Artsdata API server
+- Footlight Condenser (until switched to Artsdata Databus)
 
 Renew Lets Encrypt SSL Certificates
 =========================
