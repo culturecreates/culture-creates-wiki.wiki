@@ -1,12 +1,119 @@
+How to setup GraphDB on LightSail from scratch.  For details see the sections below.
+
+Steps from scratch
+-------------------
+1. Create new Ubuntu instance on LightSail
+1. Install Docker
+1. Install GraphDB using Docker. The image is on Docker's [culture creates corporate account](https://hub.docker.com/repository/docker/culturecreatesorg/graphdb)
+1. Install Nginx
+1. Install SSL certificate
+1. Configure Nginx to point to GraphDB for both regular and SSL traffic
+1. Copy ontologies into GraphDB from Culture Creates GitHub or load Artsdata dump
+
 Nginx 
 ======
 
+Reference [tutorial](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-20-04)
+
+Check the config
+`$ cat /etc/nginx/sites-available/db.artsdata.ca.conf `
+
+    server {
+        listen 80;
+        server_name db.artsdata.ca;
+
+        # Set max request size to fix 413 Request Entity Too Large
+
+        client_max_body_size 10M;
+    
+        location / {
+
+          # Set the proxy headers
+
+          proxy_set_header Host $host;
+          proxy_set_header X-Real-IP $remote_addr;
+          proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+          proxy_set_header X-Forwarded-Proto $scheme;
+
+          # Configure which address the request is proxied to
+
+          proxy_pass http://172.26.14.236:7200/;
+
+          # Set the security headers
+
+          add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"; #HSTS
+          add_header X-Frame-Options DENY; #Prevents clickjacking
+          add_header X-Content-Type-Options nosniff; #Prevents mime sniffing
+          add_header X-XSS-Protection "1; mode=block"; #Prevents cross-site scripting attacks
+          add_header Referrer-Policy "origin"; #Idk what this actually does";
+        }
+    }
+
+    server {
+        listen 443;
+        server_name db.artsdata.ca;
+
+        # SSL configuration
+        
+        ssl_certificate /etc/letsencrypt/live/db.artsdata.ca/fullchain.pem; # managed by Certbot
+        ssl_certificate_key /etc/letsencrypt/live/db.artsdata.ca/privkey.pem; # managed by Certbot
+        ssl on;
+        ssl_session_cache  builtin:1000  shared:SSL:10m;
+        ssl_protocols  TLSv1 TLSv1.1 TLSv1.2;
+        ssl_ciphers HIGH:!aNULL:!eNULL:!EXPORT:!CAMELLIA:!DES:!MD5:!PSK:!RC4;
+        ssl_prefer_server_ciphers on;
+
+        # Set the access log location
+        
+        access_log            /var/log/nginx/db.artsdata.ca.access.log;
+
+        # Set max request size to fix 413 Request Entity Too Large
+        
+        client_max_body_size 10M; 
+        
+        location / {
+
+          # Set the proxy headers
+
+          proxy_set_header        Host $host;
+          proxy_set_header        X-Real-IP $remote_addr;
+          proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
+          proxy_set_header        X-Forwarded-Proto $scheme;
+
+          # Configure which address the request is proxied to
+
+          proxy_pass          http://172.26.14.236:7200;
+
+          # Set the security headers
+
+          add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"; #HSTS
+          add_header X-Frame-Options DENY; #Prevents clickjacking
+          add_header X-Content-Type-Options nosniff; #Prevents mime sniffing
+          add_header X-XSS-Protection "1; mode=block"; #Prevents cross-site scripting attacks
+          add_header Referrer-Policy "origin"; #Idk what this actually does";
+        }
+    }
 
 GraphDB
 =======
 
 
-SSL for GraphDB 
-=====================
+Renew Lets Encrypt SSL Certificates
+=========================
 
-Steps to update SSL certificate
+AFAIK Certbot doesn’t currently have a GoDaddy DNS plugin, so until we move out of GoDaddy we need to renew SSL Certificates with a manual interactive session.  The command  `$ sudo certbot renew` does not work even if `$ sudo systemctl status certbot.timer` looks like the autorenew timer is correctly setup.
+
+Step to manually renew SSL Certifications
+------------
+
+1. SSH to the LightSail Instance
+1. `$ sudo certbot -d db.artsdata.ca --manual --preferred-challenges dns certonly`
+1. Copy the _acme-challenge.db.artsdata.ca value
+1. Log in to Godaddy to edit the artsdata.ca DNS
+1. Edit the TXT record _acme-challenge.db by pasting the value of the challenge
+1. Check with  `$ dig @8.8.8.8 TXT _acme-challenge.db.artsdata.ca `
+1. Press Enter in the LightSail session to continue.
+1. Wait for a confirmation that everything is updated
+1. Restart Nginx `$ sudo systemctl reload nginx` to see the certificate expiry date change in your web browser
+
+
