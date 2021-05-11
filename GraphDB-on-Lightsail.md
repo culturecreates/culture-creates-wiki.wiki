@@ -1,8 +1,8 @@
-How to setup GraphDB on LightSail from scratch.  For details see the sections below.
+How to setup GraphDB on Lightsail from scratch.  For details see the sections below.
 
 Steps from scratch
 -------------------
-1. Create new Ubuntu instance on LightSail
+1. Create new Ubuntu instance on Lightsail
 1. Install Docker
 1. Install GraphDB using Docker. The image is on Docker's [culture creates corporate account](https://hub.docker.com/repository/docker/culturecreatesorg/graphdb)
 1. Install Nginx
