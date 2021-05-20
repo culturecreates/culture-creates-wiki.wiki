@@ -10,7 +10,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | Artsdata Data Model - Docs | [artsdata-data-model](https://github.com/culturecreates/artsdata-data-model) | | | [culturecreates.github.io](https://culturecreates.github.io/artsdata-data-model/) @GitHub Pages (CI)|
 | Artsdata Ontology - Temporary |[ldfi-ontology](https://gitlab.com/linked-digital-future/ldfi-ontology) | | | [ontology.artsdata.ca](http://ontology.artsdata.ca/Performance) @S3 | 
 | GraphDB - Triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://3.97.145.197:7200) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
-| Artsdata API - Back end |[artsdata-api](https://github.com/culturecreates/artsdata-api) | | | [api.artsdata.ca](http://api.artsdata.ca) @Heroku  |
+| Artsdata API - Back end |[artsdata-api](https://github.com/culturecreates/artsdata-api) | :3003 | [artsdata-api-staging](https://artsdata-api-staging.herokuapp.com/) @Heroku | [api.artsdata.ca](http://api.artsdata.ca) @Heroku  |
 | IIIF Image Server - Back end | [footlight-iiif](https://github.com/culturecreates/footlight-iiif) | | | |
 
 
@@ -24,7 +24,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | Footlight CAPACOA - Front end |[footlight-console](https://gitlab.com/linked-digital-future/footlight-console)| | | | |
 | Footlight - Back end |[footlight-condenser](https://gitlab.com/culture-creates/footlight-condenser) | | | |
 | Footlight code snippet - Lambda | | | |
-| Wringer - Back end | [footlight-wringer](https://bitbucket.org/culturecreates/footlight-wringer/)| | | |
+| Wringer - Back end | [footlight-wringer](https://bitbucket.org/culturecreates/footlight-wringer/)| :3009 | | |
 | Data-to-RDF Plugin - Google sheets  |[data-to-rdf](https://gitlab.com/culture-creates/data-to-rdf) | | | |
 | Huginn - Agents | | | | |
 
