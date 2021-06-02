@@ -18,7 +18,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 ## Data Providers
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
-| Capacitor - Front end |  [capacitor-app](http://github.com/culturecreates/capacitor-app) |  :4200 | [capacitor-frontend-staging](https://capacitor-frontend-staging.herokuapp.com) @Heroku or  (http://3.96.80.223:4200) @Lightsail | [capacitor.culturecreates.com](capacitor.culturecreates.com) @Heroku |
+| Capacitor - Front end |  [capacitor-app](https://github.com/culturecreates/capacitor-app) |  :4200 | [capacitor-frontend-staging](http://capacitor-frontend-staging.herokuapp.com) @Heroku or  (http://3.96.80.223:4200) @Lightsail | [capacitor.culturecreates.com](capacitor.culturecreates.com) @Heroku |
 | Capacitor - Back end | [capacitor-api](https://github.com/culturecreates/capacitor-api) | :3000 | (http://3.96.80.223:3000) @Lightsail | [api.capacitor.culturecreates.com](api.capacitor.culturecreates.com) @Lightsail |
 | Footlight - Front end |[artsdata-console](https://gitlab.com/culture-creates/artsdata-console) | :3001 | | [console.artsdata.ca](https://console.artsdata.ca) @Heroku |
 | Footlight CAPACOA - Front end |[footlight-console](https://gitlab.com/linked-digital-future/footlight-console)| :3001 | | | |
