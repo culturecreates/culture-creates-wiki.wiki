@@ -105,7 +105,7 @@ Applications using these users include:
 - LDFI - [Gregory's Sample Data Implementation](https://docs.google.com/spreadsheets/d/1itkgiLM3U0bn7WVVLNZWd2gH8hBptLK5rn_0tBMKgPo/edit#gid=1867189993)
 - Footlight Wringer (should be removed)
 - Artsdata API server
-- Footlight Condenser (until switched to Artsdata Databus)
+- Footlight Condenser loads some entities in cache (RDF::Graph.load('https://db.artsdata.ca/repositories/artsdata/statements?context= [culture creates curated graphs for Place, Person and Organization]')
 
 Renew Lets Encrypt SSL Certificates
 =========================
