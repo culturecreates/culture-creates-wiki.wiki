@@ -1,3 +1,4 @@
+The following steps are for People, but the same can be repeated for schema:Place and schema:Organization by changing the SPARQL.
 1. Search for all People in Artsdata that have a Wikidata ID and that are missing a link from Wikidata back to Artsdata using this federated [SPARQL for People](https://raw.githubusercontent.com/culturecreates/sparql-library/1cc4d854de659645a080d8a431e9d55c3a85131e/artsdata/wikidata/get-wikidata-people-missing-adid.sparql) 
 1. Load the list into OpenRefine
 1. Reconcile the People and then create a Schema with "wd_uri" as the subject, "P7627 (Artsdata.ca ID)" as the predicate, and "ad_id" as the object. Add the 2 references as shown in the image.
