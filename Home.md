@@ -9,3 +9,5 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 ## Artsdata Maintenance
 [Adding Artsdata IDs to Wikidata](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-add-Artsdata-IDs-to-Wikidata)
+
+[Deploying Artsdata website](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-deploy-changes-to-artsdata.ca-home-pages)
