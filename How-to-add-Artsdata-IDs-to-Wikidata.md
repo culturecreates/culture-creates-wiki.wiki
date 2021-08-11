@@ -4,4 +4,5 @@
 4. Load the list into OpenRefine
 5. Reconcile the People and then 
 ![](https://github.com/culturecreates/culture-creates-wiki/blob/91c6479bc4f3318de716b52a52cd1c650301a940/Screen%20Shot%202021-08-11%20at%202.52.22%20PM.png)
-6. Upload the Artsdata IDs to Wikidata.
+6. Upload the Artsdata IDs to Wikidata by clicking "upload edits to Wikidata" from the Wikidata extensions drop down menu.
+![](https://github.com/culturecreates/culture-creates-wiki/blob/91c6479bc4f3318de716b52a52cd1c650301a940/Screen%20Shot%202021-08-11%20at%202.53.03%20PM.png)
