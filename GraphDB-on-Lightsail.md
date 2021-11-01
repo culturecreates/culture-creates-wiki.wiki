@@ -1,3 +1,6 @@
+Setup GraphDB
+==============
+
 How to setup GraphDB on Lightsail from scratch.  For details see the sections below.
 
 Steps from scratch
@@ -10,7 +13,7 @@ Steps from scratch
 1. Configure Nginx to point to GraphDB for both regular and SSL traffic
 1. Copy ontologies into GraphDB from Culture Creates GitHub or load Artsdata dump
 
-Nginx 
+Nginx
 ======
 
 Reference [tutorial](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-20-04)
@@ -94,7 +97,7 @@ Check the config
         }
     }
 
-GraphDB
+GraphDB Accounts
 =======
  Setup accounts using existing passwords so the applications will be able to continue working:
 1. artsdata-api
