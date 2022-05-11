@@ -1,1 +1,0 @@
-Links and explanation of how this is setup.
