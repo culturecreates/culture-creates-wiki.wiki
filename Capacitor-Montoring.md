@@ -10,3 +10,13 @@ To open a log file, use the 'tail' command in Linux to open the latest portion o
 For example: 
 `tail -f app-2022-03-15-13-42.log` (-f to follow the latest updates to the log file).
 
+# Restart capacitor backend
+Steps:
+1. SSH to the server.
+2. Move to the directory /home/ubuntu/data/application/capacitor-api
+3. Stop if the docker container is running.
+   `sudo docker-compose down`
+4. Start the server
+   `sudo docker-compose up`
+
+
