@@ -17,6 +17,6 @@ Steps:
 3. Stop if the docker container is running.
    `sudo docker-compose down`
 4. Start the server
-   `sudo docker-compose up`
+   `sudo docker-compose up -d`
 
 
