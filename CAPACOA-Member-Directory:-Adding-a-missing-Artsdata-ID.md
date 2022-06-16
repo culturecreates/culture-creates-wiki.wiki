@@ -4,7 +4,7 @@ When a new member is added to the CAPACOA member directly, and it has no Artsdat
 
 # Fix
 
-To fix a broken link in the CAPACOA member directory, follow these steps:
+To fix a broken link in the CAPACOA member directory, follow these steps to mint an Artsdata ID:
 1. Open the [Culture Creates Data-to-RDF](https://docs.google.com/spreadsheets/d/1ept4pBz8sjDn0eS-AqPQBo-U-l-wdXoTDNNR-sU5LCc/edit#gid=197933808) spreadsheet
 2. Make sure you are on the tab "Artsdata_Minted".
 3. Add a row at the bottom to mint a new ID. Be sure to include the new artsdata id `adr:K14-###` and `schema:Organization` and the name of the company in english, french or both. You can also include a history and a locality if desired for context in case we need to trouble shoot later.
