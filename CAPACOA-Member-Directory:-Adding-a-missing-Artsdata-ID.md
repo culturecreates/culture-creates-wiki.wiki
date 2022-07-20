@@ -1,6 +1,6 @@
 # Context
 
-When a new member is added to the CAPACOA member directly, and there is no existing Artsdata ID for that member organization, then the link in the CAPACOA member directory will no work. The Artsdata ID is missing even though the name appears.
+When a new member is added to the CAPACOA member directly, and there is no existing Artsdata ID for that member organization, then the link in the CAPACOA member directory will not work. The Artsdata ID is missing even though the name appears.
 
 # Fix
 
