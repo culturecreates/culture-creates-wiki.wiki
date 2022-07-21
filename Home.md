@@ -16,4 +16,6 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 [CAPACOA Member Directory: Adding a missing Artsdata ID](https://github.com/culturecreates/culture-creates-wiki/wiki/CAPACOA-Member-Directory:-Adding-a-missing-Artsdata-ID)
 
-## Culture Creates Corpo website Maintenance
+## Culture Creates Maintenance
+
+[SSL certificates](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-setup-SSL-certificate-on-culturecreates.com-Wordpress)
