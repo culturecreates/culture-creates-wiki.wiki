@@ -1,0 +1,9 @@
+Steps:
+1. Log-in to Lightsail
+2. Open an SSH session on the server wordpress-culture-creates-corpo
+3. Run the Bitnami HTTPS Configuration Tool with the command `$ sudo /opt/bitnami/bncert-tool`
+4. Follow the instructions to configure the domain culturecreates.com
+5. Do not use redirection for culturecreates.com to www.culturecreates.com or vice versa
+6. When prompted for an email use admin@culturecreates.com 
+7. Test by visiting culturecreates.com and looking at the Let's Encrypt certificate
+
