@@ -17,7 +17,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Footlight Calendar App (Front end) |[footlight-calendar-app](https://github.com/culture-creates/footlight-calendar-app) | :3000 |  (http://footlight-calendar-frontend.herokuapp.com) @Heroku |  |
-| Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culture-creates/footlight-calendar-api) | :3001, :3000 |  (http://3.96.80.223:3000/api) @Lightsail |  |
+| Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culture-creates/footlight-calendar-api) |  :3000|  (http://3.96.80.223:3000/api) @Lightsail |  |
 
 ## Data Providers
 |Product Name | Source Control | Dev Ports | Staging | Production |
