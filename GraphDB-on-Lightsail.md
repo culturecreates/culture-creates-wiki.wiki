@@ -116,7 +116,7 @@ AFAIK Certbot doesn’t currently have a GoDaddy DNS plugin, so until we move ou
 Step to manually renew SSL Certifications
 ------------
 
-1. SSH to the LightSail Instance
+1. SSH to the LightSail Instance https://lightsail.aws.amazon.com/ls/webapp/home/instances
 1. `$ sudo certbot -d db.artsdata.ca --manual --preferred-challenges dns certonly`
 1. Copy the _acme-challenge.db.artsdata.ca value
 1. Log in to Godaddy to edit the artsdata.ca DNS
