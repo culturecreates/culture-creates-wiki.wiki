@@ -116,7 +116,7 @@ AFAIK Certbot doesn’t currently have a GoDaddy DNS plugin, so until we move ou
 Step to manually renew SSL Certifications
 ------------
 
-1. SSH to the LightSail Instance https://lightsail.aws.amazon.com/ls/webapp/home/instances
+1. SSH to the LightSail instance hosting GraphDB https://lightsail.aws.amazon.com/ls/webapp/home/instances
 1. `$ sudo certbot -d db.artsdata.ca --manual --preferred-challenges dns certonly`
 1. Copy the _acme-challenge.db.artsdata.ca value
 1. Log in to Godaddy to edit the artsdata.ca DNS
@@ -124,6 +124,6 @@ Step to manually renew SSL Certifications
 1. Check with  `$ dig @8.8.8.8 TXT _acme-challenge.db.artsdata.ca `
 1. Press Enter in the LightSail session to continue.
 1. Wait for a confirmation that everything is updated
-1. Restart Nginx `$ sudo systemctl reload nginx` to see the certificate expiry date change in your web browser
+1. Restart Nginx `$ sudo systemctl reload nginx` to see the certificate expiry date change in your web browser (clear browser cache)
 
 
