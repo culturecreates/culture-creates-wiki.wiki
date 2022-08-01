@@ -11,13 +11,14 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | Artsdata Ontology - Temporary |[ldfi-ontology](https://gitlab.com/linked-digital-future/ldfi-ontology) | | | [ontology.artsdata.ca](http://ontology.artsdata.ca/Performance) @S3 | 
 | GraphDB - Triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://3.97.145.197:7200) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
 | Artsdata API - Back end |[artsdata-api](https://github.com/culturecreates/artsdata-api) | :3003 | [artsdata-api-staging](https://artsdata-api-staging.herokuapp.com/) @Heroku | [api.artsdata.ca](http://api.artsdata.ca) @Heroku  |
-| IIIF Image Server - Back end | [footlight-iiif](https://github.com/culturecreates/footlight-iiif) | | | |
 
 ## Footlight Calendar
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Footlight Calendar App (Front end) |[footlight-calendar-app](https://github.com/culture-creates/footlight-calendar-app) | :3000 |  (http://footlight-calendar-frontend.herokuapp.com) @Heroku |  |
-| Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culture-creates/footlight-calendar-api) |  :3000|  (http://3.96.80.223:3000/api) @Lightsail |  |
+| Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culture-creates/footlight-calendar-api)  |  :3000|  http://3.96.80.223:3000/api @EC2  |  |
+| IIIF Image Server |[iiif-image-server](https://github.com/culturecreates/iiif-image-server) | :8182 |   http://3.96.80.223:8182 @EC2 |  |
+
 
 ## Data Providers
 |Product Name | Source Control | Dev Ports | Staging | Production |
