@@ -17,7 +17,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | -- | -- | -- | -- | -- | 
 | Footlight Calendar App (Front end) |[footlight-calendar-app](https://github.com/culturecreates/footlight-calendar-app) | :3000 |  (http://footlight-calendar-app-staging.herokuapp.com/) @Heroku |  |
 | Footlight Calendar Admin App (Front end) |[footlight-admin](https://github.com/culturecreates/footlight-admin) | :3000 |  (http://footlight-admin-staging.herokuapp.com/) @Heroku |  |
-| Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culturecreates/footlight-calendar-api)  |  :3000|  http://3.96.80.223:3000/api @LightSail  |  |
+| Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culturecreates/footlight-calendar-api)  |  :3000|  http://3.96.80.223:3000/api @LightSail  | http://3.99.112.112:3000/api/ @EC2 |
 | IIIF Image Server |[iiif-image-server](https://github.com/culturecreates/iiif-image-server) | :8182 |   http://3.96.80.223:8182 @EC2 |  |
 
 
