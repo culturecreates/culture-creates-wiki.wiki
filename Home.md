@@ -4,10 +4,20 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 ## Hosting
 [Overview](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview)
 
-## Monitoring
-[Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Monitoring-Footlight#footlight-monitoring)
+## Capacitor
+
+### Monitoring
 
 [Capacitor](https://github.com/culturecreates/culture-creates-wiki/wiki/Capacitor-Montoring)
+
+## Footlight
+
+### How To Videos
+
+### Monitoring
+[Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Monitoring-Footlight#footlight-monitoring)
+
+
 
 ## Artsdata Maintenance
 [Adding Artsdata IDs to Wikidata](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-add-Artsdata-IDs-to-Wikidata)
