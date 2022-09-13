@@ -14,7 +14,6 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 ### How To Videos
 - How to setup a crawl schedule in Condenser [screen recording](https://youtu.be/EG43XYPfqAc)
-- How to add manual places in Condenser [screen recording](https://youtu.be/lHxKyVpaTbI)
 - How to add Organized By property in Condenser [screen recording](https://youtu.be/316XYGsZwRw)
 - How to review the Sanderson website in Footlight Console [screen recording](https://youtu.be/Ikx0cais9OM)
 - How to setup a crawler for an event in Condenser - Part 1 of 2 [screen recording](https://youtu.be/1oEmv1448tA)
