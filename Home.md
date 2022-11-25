@@ -11,6 +11,7 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 ## Footlight
 - [Monitoring Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Monitoring-Footlight#footlight-monitoring)
 - [Footlight Wringer Maintenance](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-Wringer---Maintenance)
+- [SSL setup](https://github.com/culturecreates/culture-creates-wiki/wiki/SSL-on-Footlight-Nest.js)
 
 ### How To Videos
 - How to setup a crawl schedule in Condenser [screen recording](https://youtu.be/EG43XYPfqAc)
