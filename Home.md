@@ -28,7 +28,7 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 [CAPACOA Member Directory: Adding a missing Artsdata ID](https://github.com/culturecreates/culture-creates-wiki/wiki/CAPACOA-Member-Directory:-Adding-a-missing-Artsdata-ID)
 
-[GraphDB-on-Lightsail](https://github.com/culturecreates/culture-creates-wiki/wiki/GraphDB-on-Lightsail)
+[GraphDB-on-Lightsail](https://github.com/culturecreates/culture-creates-wiki/wiki/GraphDB-on-Lightsail-:-Nginx-and-SSL)
 
 ## Culture Creates Maintenance
 
