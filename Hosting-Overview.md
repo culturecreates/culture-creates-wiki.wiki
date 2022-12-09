@@ -16,7 +16,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Footlight CMS App (Front end) |[footlight-app](https://github.com/culturecreates/footlight-app) | :3000 |  http://staging.cms.footlight.io @S3 | http://cms.footlight.io @S3  |
-| Footlight Calendar OLD Admin App (Front end) |[footlight-admin] https://github.com/culturecreates/footlight-admin) | :3000 |  http://staging.oldcms.footlight.io @S3 |  http://oldcms.footlight.io @S3 |
+| Footlight Calendar OLD Admin App (Front end) |[footlight-admin](https://github.com/culturecreates/footlight-admin) | :3000 |  http://staging.oldcms.footlight.io @S3 |  http://oldcms.footlight.io @S3 |
 | Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culturecreates/footlight-calendar-api)  |  :3000|  https://staging.api.cms.footlight.io/api @Lightsail | https://api.cms.footlight.io/api @Lightsail |
 | Footlight Open API (Back end) | |  :3030| https://staging.api.footlight.io/api @Lightsail  | https://api.footlight.io/api @Lightsail |
 | IIIF Image Server |[iiif-image-server](https://github.com/culturecreates/iiif-image-server) | :8182 |   http://3.96.80.223:8182 @EC2 | http://3.96.80.223:8182 @EC2  |
