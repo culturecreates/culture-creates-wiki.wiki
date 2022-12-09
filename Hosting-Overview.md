@@ -17,8 +17,8 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | -- | -- | -- | -- | -- | 
 | Footlight Calendar App (Front end) |[footlight-calendar-app](https://github.com/culturecreates/footlight-calendar-app) | :3000 |  (http://footlight-calendar-app-staging.herokuapp.com) @Heroku |http://footlight-calendar-app.herokuapp.com @Heroku  |
 | Footlight Calendar Admin App (Front end) |[footlight-admin](https://github.com/culturecreates/footlight-admin) | :3000 |  (http://footlight-admin-staging.herokuapp.com) @Heroku | http://footlight-admin.herokuapp.com @Heroku |
-| Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culturecreates/footlight-calendar-api)  |  :3000|  http://3.96.80.223:3000/api @EC2 | http://3.99.112.112:3000/api @EC2 |
-| Footlight Open API (Back end) | |  :3030|  http://3.96.80.223:3030/api @EC2  | http://3.99.112.112:3030/api @EC2 |
+| Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culturecreates/footlight-calendar-api)  |  :3000|  https://staging.api.cms.footlight.io/api @Lightsail | https://api.cms.footlight.io/api @Lightsail |
+| Footlight Open API (Back end) | |  :3030| https://staging.api.footlight.io/api @Lightsail  | https://api.footlight.io/api @Lightsail |
 | IIIF Image Server |[iiif-image-server](https://github.com/culturecreates/iiif-image-server) | :8182 |   http://3.96.80.223:8182 @EC2 | http://3.96.80.223:8182 @EC2  |
 
 
