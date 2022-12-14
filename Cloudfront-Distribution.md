@@ -13,6 +13,7 @@ Our React App does all routing internally using Javascript. To prevent cloudfron
 1. Select 403 HTTP error code
 1. Select Customize error response.
 2. Set the "Response page path" to /index.html and HTTP Response code to 200:OK.
+1. Create an invalidation to make this new error page take effect.
 
 ## 3. change cname to point to the new cloudfront distribution
 1. login to edit the dns records
