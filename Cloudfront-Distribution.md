@@ -8,7 +8,7 @@ Websites hosted on S3 need a cloudfront distribution in order to support SSL.
 1. Settings section: Default root object --> set to the default page (index.html).
 
 ## 2. create a custom error page in the cloudfront distribution
-Our React App does all routing to urls with paths. To prevent cloudfront from throwing a 403 when the path does not exist, we need to create a custom error page that redirects to the index.html.
+Our React App does all routing internally using Javascript. To prevent cloudfront from throwing a 403 when the path does not exist, we need to create a custom error page that redirects to index.html.
 1. In the CloudFront distribution, create a new Error Page.
 1. Select 403 HTTP error code and set the "Response page path" to /index.html HTTP 200.
 
