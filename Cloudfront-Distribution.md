@@ -7,8 +7,13 @@ Websites hosted on S3 need a cloudfront distribution in order to support SSL.
 1. Settings section: Custom SSL certificate --> choose a certificate that covers the subdomain (create new if needed).
 1. Settings section: Default root object --> set to the default page (index.html).
 
-## 2. change cname to point to the new cloudfront distribution
+## 2. create a custom error page in the cloudfront distribution
+Our React App does all routing to urls with paths. To prevent cloudfront from throwing a 403 when the path does not exist, we need to create a custom error page that redirects to the index.html.
+1. In the CloudFront distribution, create a new Error Page.
+1. Select 403 HTTP error code and set the "Response page path" to /index.html HTTP 200.
+
+## 3. change cname to point to the new cloudfront distribution
 1. login to edit the dns records
 1. Change the cname from the S3 bucket to the cloudfront distribution (example dcjioohsz7nq.cloudfront.net)
 
-## 3. Add a cloudfront invalidation to the deploy scripts in Github
+## 4. Add a cloudfront invalidation to the deploy scripts in Github
