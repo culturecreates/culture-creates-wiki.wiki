@@ -4,10 +4,8 @@
 
 3. In the Commit Changes section, briefly document your change, and then click Commit Changes to make your edits on Staging.
 
-**UPDATE: Ask Gregory to deploy to Staging.** The automatic build process needs to be fixed. You can still do steps 4 and 5 once deployed to Staging.
+**UPDATE: Ask Culture Creates admin to deploy to Staging.**
 
-4. View your changes here: https://artsdata-trifid-staging.herokuapp.com/. Changes may take a couple minutes to appear. Make any additional changes as necessary until you are happy.
+Note for Culture Creates admin: > git push heroku
 
-5. (Caitlin / Gregory) Once done, promote the changes from Staging to the live site (Production): Log into http://heroku.com, go to artsdata-trifid, and then click promote changes (you can preview as a final check). 
-
-The changes appear on the live site.
+4. View your changes on the live site at http://kg.artsdata.ca
