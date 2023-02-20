@@ -6,6 +6,6 @@
 
 **UPDATE: Automatic deployment to Production.**
 
-Note for Culture Creates admin: `git push heroku`. To add the heroku remote to git, first use `heroku info artsdata-trifid-production` and use the Git URL with `git remote add heroku [Git URL]`
+Note for Culture Creates admin: Heroku is linked to Github from Heroku. To manually deploy you can use `git push heroku`. To add the heroku remote to git, first use `heroku info artsdata-trifid-production` and use the Git URL with `git remote add heroku [Git URL]`
 
 4. Wait 1 minute to view your changes on the live site at http://kg.artsdata.ca
