@@ -16,3 +16,8 @@ where {
     graph ?g { ?s wdt:P31 ?o .}
 } 
 ```
+
+
+## To improve
+1. Use Databus
+2. Trigger post-import process to create address.
