@@ -10,13 +10,14 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 When a service is clearly down and unavailable:
 
-CALL 514.316.6976
+Call +1-514-316-6976
 
-During daytime hours 8am ET - 10pm ET
+During daytime hours 9am ET - 6pm ET:
   1. Forwards to Gregory's cell phone.
-  2. If Gregory does not answer it forwards to Caitlin's cell phone. 
-During night hours (day in India) 10pm ET - 8am ET.
-  1. Forwards to support in India
+  2. If Gregory does not answer it forwards to Caitlin's cell phone (pending approval from Caitlin)
+
+During night hours (day in India) 10pm ET - 8am ET:
+  1. Forwards to support in India.
   2. If no answer, forwards to Gregory's cell phone.
 
 ## Incident Reports
