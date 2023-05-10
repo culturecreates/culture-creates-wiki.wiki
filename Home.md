@@ -8,7 +8,7 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 ## Escalation Procedure
 
-When a service is clearly down and unavailable:
+When a service is clearly down and unavailable, call the Culture Creates tech support hot line:
 
 Call +1-514-316-6976
 
