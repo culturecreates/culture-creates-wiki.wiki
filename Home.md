@@ -4,6 +4,21 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 ## Hosting
 [Overview](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview) of all projects developed and hosted by Culture Creates.
 
+[Backup and emergency restore plans](https://docs.google.com/document/d/1gN9y_mrOY7qZv47OeLNxoSjB8NJX5oeMnDGfY09nuNs/edit#heading=h.stawuovas70h) - Document of backups and monitoring tools
+
+## Escalation Procedure
+
+When a service is clearly down and unavailable:
+
+CALL 514.316.6976
+
+During daytime hours 8am ET - 10pm ET
+  1. Forwards to Gregory's cell phone.
+  2. If Gregory does not answer it forwards to Caitlin's cell phone. 
+During night hours (day in India) 10pm ET - 8am ET.
+  1. Forwards to support in India
+  2. If no answer, forwards to Gregory's cell phone.
+
 ## Incident Reports
 
 For any incident in a product or service please fill out an incident report.
