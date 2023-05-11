@@ -22,7 +22,7 @@ When a service is clearly down and unavailable, call the Culture Creates tech su
 
 Call +1-514-316-6976
 
-During daytime hours 9am ET - 6pm ET:
+During daytime hours 9am ET - 5pm ET:
   1. Forwards to Gregory's cell phone.
   2. If Gregory does not answer it forwards to Caitlin's cell phone (pending approval from Caitlin)
 
