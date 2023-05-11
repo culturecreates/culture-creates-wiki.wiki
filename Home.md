@@ -12,9 +12,9 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 #### Maintenance Window
 
-Maintenance for bug fixes and feature updates happens at 1 AM on any day. A maintenance deployment typically take 4 minutes. Maximum downtime if maintenance update fails is 15 min (time to re-deploy previous version). 
+unscheduled maintenance updates for bug fixes and patches happens at 1 AM on any day. A deployment typically take under 5 minutes. Maximum downtime if maintenance update fails is 15 min (time to re-deploy previous version). 
 
-Larger maintenance updates, or updates during the daytime will be scheduled in advance.
+Large maintenance updates, or updates during the daytime will be scheduled in advance.
 
 #### Escalation Procedure
 
