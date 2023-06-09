@@ -1,4 +1,3 @@
-# Migrate footlight database backup and restore
 
 1. Clone [Footlight-aggregator ](https://github.com/culturecreates/footlight-aggregator).
 2. Find the script [database-restore-script.sh](https://github.com/culturecreates/footlight-aggregator/blob/main/script/database-restore-script.sh)
