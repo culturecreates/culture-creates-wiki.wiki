@@ -41,7 +41,7 @@ https://github.com/culturecreates/incident-reports
 
 ## Footlight
 - [Monitoring Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Monitoring-Footlight#footlight-monitoring)
-- [Restore footlight database backup](https://github.com/culturecreates/culture-creates-wiki/wiki/Migrate-footlight-database-backup-and-restore)
+- [Restore footlight database backup](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-restore-footlight-database-backup)
 - [Footlight Wringer Maintenance](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-Wringer---Maintenance)
 - [SSL setup](https://github.com/culturecreates/culture-creates-wiki/wiki/SSL-on-Footlight-Nest.js)
 
