@@ -8,7 +8,7 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 #### Service Level Agreement
 
-[Add link here]
+Clients deserve 100% uptime. We do everything to make that happen.
 
 #### Maintenance Window
 
