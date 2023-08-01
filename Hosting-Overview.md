@@ -17,7 +17,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | -- | -- | -- | -- | -- | 
 | Footlight CMS (Front end) |[footlight-app](https://github.com/culturecreates/footlight-app) | :80 |  http://staging.cms.footlight.io @S3 | http://cms.footlight.io @S3  |
 | OLD Footlight CMS (Front end) |[footlight-admin](https://github.com/culturecreates/footlight-admin) | :80 |  http://staging.oldcms.footlight.io @S3 |  http://oldcms.footlight.io @S3 |
-| Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culturecreates/footlight-calendar-api)  |  :80|  https://staging.api.cms.footlight.io/api [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/staging-server-1/connect) | https://api.cms.footlight.io/api [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/production-server-7/connect) |
+| Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culturecreates/footlight-calendar-api)  |  :80|  https://staging.api.cms.footlight.io/api Lightsail: [staging-server-1](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/staging-server-1/connect) | https://api.cms.footlight.io/api Lightsail: [production-server-7](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/production-server-7/connect) |
 | Footlight Open API (Back end) | |  :80| https://staging.api.footlight.io/api @Lightsail  | https://api.footlight.io/api @Lightsail |
 | IIIF Image Server |[iiif-image-server](https://github.com/culturecreates/iiif-image-server) | :8182 |   http://3.96.80.223:8182 @Lightsail | http://3.96.80.223:8182 @Lightsail  |
 
