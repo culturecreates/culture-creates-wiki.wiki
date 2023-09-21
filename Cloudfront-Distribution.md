@@ -22,3 +22,30 @@ Our React App does all routing internally using Javascript. To prevent cloudfron
 1. Change the cname from the S3 bucket to the cloudfront distribution (example dcjioohsz7nq.cloudfront.net)
 
 ## 4. Add a cloudfront invalidation to the deploy scripts in Github
+
+Example yaml workflow:
+```
+steps:
+      - name: checkout
+        uses: actions/checkout@v2
+        
+      - name: setup node
+        run: npm install
+        
+      - name: build
+        run: npm run build:production
+        
+      # Upload to S3
+      - name: sync s3
+        run: aws s3 sync ./build s3://${{env.WEBHOSTING_BUCKET_NAME}}/ --acl public-read --delete --exclude index.html
+
+      - name: set cache-control on index.html 
+        run: aws s3 cp ./build/index.html s3://${{env.WEBHOSTING_BUCKET_NAME}}/index.html --metadata-directive REPLACE --cache-control max-age=0,s-maxage=86400 --acl public-read --content-type text/html
+
+      # Invalidate CloudFront (this action)
+      - name: Invalidate CloudFront
+        uses: chetan/invalidate-cloudfront-action@v2
+        env:
+          DISTRIBUTION: E3S97I9K4Q2UXB
+          PATHS: "/*"
+```
