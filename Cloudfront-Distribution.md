@@ -2,7 +2,7 @@ Websites hosted on S3 need a cloudfront distribution in order to support SSL.
 
 ## 1. create a cloudfront distribution
 1. Start a new cloudfront distribution
-1. Origin section: Origin domain --> choose S3 website endpoint (example cms.footlight.io.s3-website.ca-central-1.amazonaws.com)
+1. Origin section: Origin domain --> choose S3 bucket (not website) endpoint (example cms.footlight.io.s3.ca-central-1.amazonaws.com)
 1. Settings section: Alternate domain name (CNAME) --> Add your domain (example cms.footlight.io)
 1. Settings section: Custom SSL certificate --> choose a certificate that covers the subdomain (create new if needed).
 1. Settings section: Default root object --> set to the default page (index.html).
