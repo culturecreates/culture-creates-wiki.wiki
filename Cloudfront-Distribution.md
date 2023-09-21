@@ -7,6 +7,7 @@ Websites hosted on S3 need a cloudfront distribution in order to support SSL.
 1. Settings section: Custom SSL certificate --> choose a certificate that covers the subdomain (create new if needed).
 1. Settings section: Default root object --> set to the default page (index.html).
 1. Web Application Firewall (WAF) section: Enable security protections 
+1. Default cache behaviour section: select "Redirect HTTP to HTTPS"
 
 ## 2. create a custom error page in the cloudfront distribution
 Our React App does all routing internally using Javascript. To prevent cloudfront from throwing a 403 when the path does not exist, we need to create a custom error page that redirects to index.html.
