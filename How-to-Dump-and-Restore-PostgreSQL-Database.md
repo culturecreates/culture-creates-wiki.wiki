@@ -1,3 +1,5 @@
+This process was documented for use in the Capacitor project. 
+
 # Steps to find container_id
 1. SSH to the instance from which the dump is to be created.
 2. List all docker containers and identify the postgres container id.
