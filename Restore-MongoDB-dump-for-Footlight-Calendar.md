@@ -6,7 +6,10 @@
 `mongorestore --host "$DESTINATION_IP" --port "$DESTINATION_PORT" --db footlight-calendar <dump-file> --drop`
 
 # Example for MondoDB running in Docker 
-1. cd into your footlight-calendar-api directory
+
+These steps can be used on a local PC to run the Footlight Calendar CMS backend with a data dump.
+ 
+1. cd into your footlight-calendar-api directory or git clone if you don't already have it.
 
 `docker-compose up`
 
