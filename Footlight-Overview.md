@@ -2,13 +2,15 @@ Overview of all Footlight related topics including Footlight Console and Footlig
 
 # Footlight CMS
 
-## How To 
-
-# Footlight Console
-- [Monitoring Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Monitoring-Footlight#footlight-monitoring)
 - [Restore footlight database backup](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-restore-footlight-database-backup)
 - [Footlight Wringer Maintenance](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-Wringer---Maintenance)
 - [SSL setup](https://github.com/culturecreates/culture-creates-wiki/wiki/SSL-on-Footlight-Nest.js)
+
+
+## How To 
+
+# Footlight Console
+- [Monitoring Footlight Console](https://github.com/culturecreates/culture-creates-wiki/wiki/Monitoring-Footlight#footlight-monitoring)
 
 ## How To
 - How to setup a crawl schedule in Condenser [screen recording](https://youtu.be/EG43XYPfqAc)
