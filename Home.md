@@ -3,7 +3,7 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 ## Sections
 
-- [Hosting](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview): all IT procedures and projects developed and hosted by Culture Creates.
+- [Hosting](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview)
 
 - [Capacitor](https://github.com/culturecreates/culture-creates-wiki/wiki/Capacitor-Montoring)
 
