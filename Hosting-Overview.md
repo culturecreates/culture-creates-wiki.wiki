@@ -1,4 +1,4 @@
-This section describes Culture Creates hosting for all productions and services.
+This section describes Culture Creates hosting for all products and services.
 
 [Backup and emergency restore plans](https://docs.google.com/document/d/1gN9y_mrOY7qZv47OeLNxoSjB8NJX5oeMnDGfY09nuNs/edit#heading=h.stawuovas70h) - Document of backups and monitoring tools
 
