@@ -4,37 +4,6 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 ## Hosting
 [Overview](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview) of all projects developed and hosted by Culture Creates.
 
-[Backup and emergency restore plans](https://docs.google.com/document/d/1gN9y_mrOY7qZv47OeLNxoSjB8NJX5oeMnDGfY09nuNs/edit#heading=h.stawuovas70h) - Document of backups and monitoring tools
-
-#### Service Level Agreement
-
-Clients deserve 100% uptime. We do everything to make that happen.
-
-#### Maintenance Window
-
-Unscheduled maintenance updates for bug fixes and patches happen between 1 AM and 4 AM on any day. A deployment typically take under 5 minutes. Maximum downtime if maintenance update fails is 15 min (time to re-deploy previous version). 
-
-Large maintenance updates, or updates during the daytime will be scheduled in advance.
-
-#### Escalation Procedure
-
-When a service is clearly down and unavailable, call the Culture Creates tech support escalation number:
-
-Call +1-514-316-6976
-
-During daytime hours 9am ET - 5pm ET:
-  1. Forwards to Gregory's cell phone.
-  2. If Gregory does not answer it forwards to Caitlin's cell phone (pending approval from Caitlin)
-
-During night hours (day in India) 10pm ET - 8am ET:
-  1. Forwards to support in India.
-  2. If no answer, forwards to Gregory's cell phone.
-
-### Incident Reports
-
-For any incident in a product or service please fill out an incident report.
-https://github.com/culturecreates/incident-reports
-
 ## Capacitor
 
 - [Monitoring Capacitor](https://github.com/culturecreates/culture-creates-wiki/wiki/Capacitor-Montoring)
