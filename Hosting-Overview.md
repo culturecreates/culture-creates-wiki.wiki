@@ -1,9 +1,45 @@
-# Overview of hosted software
+This section describes Culture Creates hosting for all productions and services.
 
-![](https://culturecreates.github.io/artsdata-data-model/images/artsdata-architecture-4.svg)
+# General IT
 
-For documentation on each bubble visit (https://culturecreates.github.io/artsdata-data-model/architecture/overview.html)
+[Backup and emergency restore plans](https://docs.google.com/document/d/1gN9y_mrOY7qZv47OeLNxoSjB8NJX5oeMnDGfY09nuNs/edit#heading=h.stawuovas70h) - Document of backups and monitoring tools
+
+## Service Level Agreement
+
+Clients deserve 100% uptime. We do everything to make that happen.
+
+## Maintenance Window
+
+Unscheduled maintenance updates for bug fixes and patches happen between 1 AM and 4 AM on any day. A deployment typically take under 5 minutes. Maximum downtime if maintenance update fails is 15 min (time to re-deploy previous version). 
+
+Large maintenance updates, or updates during the daytime will be scheduled in advance.
+
+## Escalation Procedure
+
+When a service is clearly down and unavailable, call the Culture Creates tech support escalation number:
+
+Call +1-514-316-6976
+
+During daytime hours 9am ET - 5pm ET:
+  1. Forwards to Gregory's cell phone.
+  2. If Gregory does not answer it forwards to Caitlin's cell phone (pending approval from Caitlin)
+
+During night hours (day in India) 10pm ET - 8am ET:
+  1. Forwards to support in India.
+  2. If no answer, forwards to Gregory's cell phone.
+
+### Incident Reports
+
+For any incident in a product or service please fill out an incident report.
+https://github.com/culturecreates/incident-reports
+
+
+# Products
+
 ## Artsdata Platform
+
+For documentation on Artsdata platform visit (https://culturecreates.github.io/artsdata-data-model/architecture/overview.html)
+
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Artsdata - Website |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | [artsdata-trifid-staging](https://artsdata-trifid-staging.herokuapp.com) @Heroku (CI) | [kg.artsdata.ca](http://kg.artsdata.ca) @Heroku |
@@ -12,7 +48,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | GraphDB - Triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://3.97.145.197:7200) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
 | Artsdata API - Back end |[artsdata-api](https://github.com/culturecreates/artsdata-api) | :3003 | [artsdata-api-staging](https://artsdata-api-staging.herokuapp.com/) @Heroku | [api.artsdata.ca](http://api.artsdata.ca) @Heroku  |
 
-## Footlight Calendar
+## Footlight CMS
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Footlight CMS (Front end) |[footlight-app](https://github.com/culturecreates/footlight-app) | :80 |  http://staging.cms.footlight.io @S3 | http://cms.footlight.io @S3  |
@@ -23,7 +59,7 @@ For documentation on each bubble visit (https://culturecreates.github.io/artsdat
 | IIIF Image Server |[iiif-image-server](https://github.com/culturecreates/iiif-image-server) | :8182 |   http://3.96.80.223:8182    Lightsail: [staging-server-1](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/staging-server-1/connect) | http://3.96.80.223:8182     Lightsail: [production-server-5](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/production-server-5/connect)  |
 
 
-## Data Providers
+## Other Data Pipelines
 |Product Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Capacitor - Front end |  [capacitor-app](https://github.com/culturecreates/capacitor-app) |  :4200 | [capacitor-frontend-staging](http://capacitor-frontend-staging.herokuapp.com) @Heroku or  (http://3.96.80.223:4200) @Lightsail | [capacitor.culturecreates.com](http://capacitor.culturecreates.com) @Heroku |
