@@ -1,4 +1,4 @@
-Overview of all Footlight related topics.
+Overview of all Footlight related topics including Footlight Console and Footlight CMS.
 
 # Footlight CMS
 
