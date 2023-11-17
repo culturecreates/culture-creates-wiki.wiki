@@ -1,18 +1,24 @@
-Overview of all Footlight related topics including Footlight Console and Footlight CMS.
+Overview of all Footlight related topics, guides and "How To" including Footlight Console and Footlight CMS.  For hosting see the hosting section.
 
 # Footlight CMS
 
-- [Restore Footlight CMS database backup](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-restore-footlight-database-backup)
-- [SSL setup](https://github.com/culturecreates/culture-creates-wiki/wiki/SSL-on-Footlight-Nest.js)
-
+This section includes the front-end CMS, the backend Open API and Admin API, the database and the Footlight Aggregator.
 
 ## How To 
 
-# Footlight Console (Condenser, Wringer)
+- [Restore Footlight CMS database backup](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-restore-footlight-database-backup)
+- [SSL setup](https://github.com/culturecreates/culture-creates-wiki/wiki/SSL-on-Footlight-Nest.js)
+- How to dump data to csv
+
+# Footlight Console
+
+This section is about the older Footlight tools: Console front-end, Condenser, and Wringer.
+
+## How To 
 - [Footlight Wringer Maintenance](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-Wringer---Maintenance)
 - [Monitoring Footlight Console](https://github.com/culturecreates/culture-creates-wiki/wiki/Monitoring-Footlight#footlight-monitoring)
 
-## How To
+## How To Videos
 - How to setup a crawl schedule in Condenser [screen recording](https://youtu.be/EG43XYPfqAc)
 - How to add Organized By property in Condenser [screen recording](https://youtu.be/316XYGsZwRw)
 - How to review the Sanderson website in Footlight Console [screen recording](https://youtu.be/Ikx0cais9OM)
