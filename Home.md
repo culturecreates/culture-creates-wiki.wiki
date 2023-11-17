@@ -1,12 +1,11 @@
 # Welcome to the Culture Creates Wiki!
 This is a public Wiki site so please make sure there is nothing risky stored here.
 
-## Hosting
-[Overview](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview) of all projects developed and hosted by Culture Creates.
+## Sections
 
-## Capacitor
+- [Hosting](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview): all IT procedures and projects developed and hosted by Culture Creates.
 
-- [Monitoring Capacitor](https://github.com/culturecreates/culture-creates-wiki/wiki/Capacitor-Montoring)
+- [Capacitor](https://github.com/culturecreates/culture-creates-wiki/wiki/Capacitor-Montoring)
 
 ## Footlight
 - [Monitoring Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Monitoring-Footlight#footlight-monitoring)
