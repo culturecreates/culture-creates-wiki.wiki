@@ -34,13 +34,13 @@ For any incident in a product or service please fill out an incident report.
 https://github.com/culturecreates/incident-reports
 
 
-# Products
+# Servers grouped by Product
 
 ## Artsdata Platform
 
 For documentation on Artsdata platform visit (https://culturecreates.github.io/artsdata-data-model/architecture/overview.html)
 
-|Product Name | Source Control | Dev Ports | Staging | Production |
+| Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Artsdata - Website |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | [artsdata-trifid-staging](https://artsdata-trifid-staging.herokuapp.com) @Heroku (CI) | [kg.artsdata.ca](http://kg.artsdata.ca) @Heroku |
 | Artsdata Data Model - Docs | [artsdata-data-model](https://github.com/culturecreates/artsdata-data-model) | | [culturecreates.github.io](https://culturecreates.github.io/artsdata-data-model/) @GitHub Pages (CI)|
@@ -49,7 +49,7 @@ For documentation on Artsdata platform visit (https://culturecreates.github.io/a
 | Artsdata API - Back end |[artsdata-api](https://github.com/culturecreates/artsdata-api) | :3003 | [artsdata-api-staging](https://artsdata-api-staging.herokuapp.com/) @Heroku | [api.artsdata.ca](http://api.artsdata.ca) @Heroku  |
 
 ## Footlight CMS
-|Product Name | Source Control | Dev Ports | Staging | Production |
+| Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Footlight CMS (Front end) |[footlight-app](https://github.com/culturecreates/footlight-app) | :80 |  http://staging.cms.footlight.io @S3 | http://cms.footlight.io @S3  |
 | OLD Footlight CMS (Front end) |[footlight-admin](https://github.com/culturecreates/footlight-admin) | :80 |  http://staging.oldcms.footlight.io @S3 |  http://oldcms.footlight.io @S3 |
@@ -60,7 +60,7 @@ For documentation on Artsdata platform visit (https://culturecreates.github.io/a
 
 
 ## Other Data Pipelines
-|Product Name | Source Control | Dev Ports | Staging | Production |
+| Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Capacitor - Front end |  [capacitor-app](https://github.com/culturecreates/capacitor-app) |  :4200 | [capacitor-frontend-staging](http://capacitor-frontend-staging.herokuapp.com) @Heroku or  (http://3.96.80.223:4200) @Lightsail | [capacitor.culturecreates.com](http://capacitor.culturecreates.com) @Heroku |
 | Capacitor - Back end | [capacitor-api](https://github.com/culturecreates/capacitor-api) | :3000 | (http://3.96.80.223:3000) @Lightsail | [api.capacitor.culturecreates.com](http://api.capacitor.culturecreates.com) @EC2 |
@@ -74,7 +74,7 @@ For documentation on Artsdata platform visit (https://culturecreates.github.io/a
 
 
 ## Data Consumers
-|Product Name | Source Control | Dev Ports | Staging | Production |
+| Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Culture In-Time  |[culture-intime](https://github.com/culturecreates/Culture-inTime)|:3000 | https://culture-intime-staging.herokuapp.com @Heroku |https://culture-intime-production.herokuapp.com @Heroku |
 | Culture In-Time GraphDb  |[graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://99.79.129.47) repo:culture-intime-staging @Lightsail | (http://99.79.129.47) repo:culture-intime-production @Lightsail |
@@ -83,7 +83,7 @@ For documentation on Artsdata platform visit (https://culturecreates.github.io/a
 | NAC Chat Bot - DialogAI | [nac-bot-fulfillment](https://bitbucket.org/culturecreates/nac-bot-fulfillment/)
 
 ## Other 
-|Product Name | Source Control | Dev Ports | Staging | Production |
+| Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Culture Creates - Wordpress |  | | | [www.culturecreates.com](http://www.culturecreates.com) @Lightsail |
 | Named Entity Extraction - R&D | [gradiant-ai-ner](https://gitlab.com/culture-creates/gradiant-ai-ner) |||
