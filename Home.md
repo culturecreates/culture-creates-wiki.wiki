@@ -9,11 +9,11 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 - [Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-Overview)
 
-- [Artsdata Platform]
+- [Artsdata](https://github.com/culturecreates/culture-creates-wiki/wiki/Artsdata-Overview)
 
-## Culture Creates Maintenance
+- [Culture Creates Corporate Website]
 
-[SSL certificates](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-setup-SSL-certificate-on-culturecreates.com-Wordpress)
+
 
 ## Dev Ops
 
