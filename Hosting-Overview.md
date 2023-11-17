@@ -1,7 +1,5 @@
 This section describes Culture Creates hosting for all productions and services.
 
-# General IT
-
 [Backup and emergency restore plans](https://docs.google.com/document/d/1gN9y_mrOY7qZv47OeLNxoSjB8NJX5oeMnDGfY09nuNs/edit#heading=h.stawuovas70h) - Document of backups and monitoring tools
 
 ## Service Level Agreement
@@ -16,17 +14,22 @@ Large maintenance updates, or updates during the daytime will be scheduled in ad
 
 ## Escalation Procedure
 
-When a service is clearly down and unavailable, call the Culture Creates tech support escalation number:
+When a service is clearly down and unavailable for over 10 minutes, call the Culture Creates tech support escalation number:
 
 Call +1-514-316-6976
 
 During daytime hours 9am ET - 5pm ET:
   1. Forwards to Gregory's cell phone.
   2. If Gregory does not answer it forwards to Caitlin's cell phone (pending approval from Caitlin)
+  3. If there is no answer, please leave a voice message. This will send an email to the support team with the recording.
 
-During night hours (day in India) 10pm ET - 8am ET:
-  1. Forwards to support in India.
-  2. If no answer, forwards to Gregory's cell phone.
+During evening hours 5pm ET - 10pm ET:
+   1. Please leave a voice message. This will send an email to the support team with the recording.
+  
+During night hours (day in India) 10pm ET - 9am ET:
+  1. Forwards to support in India to Suhail's cell phone (pending approval from Suhail)
+  2. If there is no answer, please leave a voice message. This will send an email to the support team with the recording.
+
 
 ### Incident Reports
 
