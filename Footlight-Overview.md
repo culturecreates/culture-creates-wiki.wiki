@@ -2,14 +2,14 @@ Overview of all Footlight related topics including Footlight Console and Footlig
 
 # Footlight CMS
 
-- [Restore footlight database backup](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-restore-footlight-database-backup)
-- [Footlight Wringer Maintenance](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-Wringer---Maintenance)
+- [Restore Footlight CMS database backup](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-restore-footlight-database-backup)
 - [SSL setup](https://github.com/culturecreates/culture-creates-wiki/wiki/SSL-on-Footlight-Nest.js)
 
 
 ## How To 
 
-# Footlight Console
+# Footlight Console (Condenser, Wringer)
+- [Footlight Wringer Maintenance](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-Wringer---Maintenance)
 - [Monitoring Footlight Console](https://github.com/culturecreates/culture-creates-wiki/wiki/Monitoring-Footlight#footlight-monitoring)
 
 ## How To
