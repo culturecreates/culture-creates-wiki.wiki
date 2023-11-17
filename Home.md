@@ -9,15 +9,7 @@ This is a public Wiki site so please make sure there is nothing risky stored her
 
 - [Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-Overview)
 
-
-## Artsdata Maintenance
-[Adding Artsdata IDs to Wikidata](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-add-Artsdata-IDs-to-Wikidata)
-
-[Deploying Artsdata website](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-deploy-changes-to-artsdata.ca-home-pages)
-
-[CAPACOA Member Directory: Adding a missing Artsdata ID](https://github.com/culturecreates/culture-creates-wiki/wiki/CAPACOA-Member-Directory:-Adding-a-missing-Artsdata-ID)
-
-[GraphDB-on-Lightsail](https://github.com/culturecreates/culture-creates-wiki/wiki/GraphDB-on-Lightsail-:-Nginx-and-SSL)
+- [Artsdata Platform]
 
 ## Culture Creates Maintenance
 
