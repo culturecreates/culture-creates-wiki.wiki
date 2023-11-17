@@ -8,7 +8,7 @@ This section includes the front-end CMS, the backend Open API and Admin API, the
 
 - [Restore Footlight CMS database backup](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-restore-footlight-database-backup)
 - [SSL setup](https://github.com/culturecreates/culture-creates-wiki/wiki/SSL-on-Footlight-Nest.js)
-- How to dump data to csv
+- [How to dump data to csv](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-dump-data-to-csv)
 
 # Footlight Console
 
