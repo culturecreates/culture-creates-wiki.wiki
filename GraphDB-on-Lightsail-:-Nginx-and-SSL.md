@@ -99,7 +99,7 @@ GraphDB Accounts
 =======
  Setup accounts using existing passwords so the applications will be able to continue working:
 1. artsdata-api
-1. ldfi-aip
+1. ldfi-api
 
 Applications using these users include:
 - Data-to-RDF plugin for Google Sheets (should be switched to Artsdata Databus)
