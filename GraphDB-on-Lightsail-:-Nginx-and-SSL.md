@@ -111,9 +111,15 @@ Applications using these users include:
 Renew Lets Encrypt SSL Certificates
 =========================
 
+### Pre-requisites: 
+
+- Login credentials to AWS LightSail to manage GraphDB Instance in production.
+- Login credentials for GoDaddy to manage DNS for artsdata.ca
+
+ 
 AFAIK Certbot doesn’t currently have a GoDaddy DNS plugin, so until we move out of GoDaddy we need to renew SSL Certificates with a manual interactive session.  The command  `$ sudo certbot renew` does not work even if `$ sudo systemctl status certbot.timer` looks like the autorenew timer is correctly setup.
 
-Step to manually renew SSL Certifications
+Steps to manually renew SSL Certifications
 ------------
 
 1. SSH to the LightSail instance hosting GraphDB https://lightsail.aws.amazon.com/ls/webapp/home/instances
