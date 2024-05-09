@@ -7,11 +7,17 @@ This GitHub Action automates the process of synchronizing the production and sta
    **Technical Steps:**
 
 1.The file name for the new production dump is set as the current date.
+
 2.SSH into the production instance in Lightsail.
+
 3.Docker exec into the MongoDB container and create a MongoDB dump using the mongodump command.
+
 4.Copy the dump file from the container into the instance.
+
 5.ZIP the dump file and upload into S3.
+
 6.Remove the dump from the instance as well as the docker container.
+
 
 2. **Download Backup and Update Staging Database:** Next, the workflow downloads the database backup from Amazon S3 and updates the staging database with the latest production data.
 
