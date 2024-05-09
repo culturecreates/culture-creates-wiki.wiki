@@ -6,7 +6,7 @@ This GitHub Action automates the process of synchronizing the production and sta
 
    **Technical Steps:**
 
-1.The file name for the new production dump is set as the current date.
+nbsp 1.The file name for the new production dump is set as the current date.
 
 2.SSH into the production instance in Lightsail.
 
