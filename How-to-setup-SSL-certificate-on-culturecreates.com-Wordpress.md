@@ -7,3 +7,8 @@ Steps:
 6. When prompted for an email use admin@culturecreates.com 
 7. Test by visiting culturecreates.com and looking at the Let's Encrypt certificate
 
+## Hosting Diagram using CloudFront and Route 53
+
+![](https://github.com/culturecreates/culture-creates-wiki/blob/main/Corpo%20Website%20Hosting%20Diagram.drawio.png)
+
+[edit](https://app.diagrams.net/#Hculturecreates%2Fculture-creates-wiki%2Fmain%2FCorpo%20Website%20Hosting%20Diagram.drawio#%7B%22pageId%22%3A%2266U-YrVXCCfPf5cJQVHg%22%7D) 
