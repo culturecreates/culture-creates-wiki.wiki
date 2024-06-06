@@ -72,7 +72,7 @@ For documentation on Artsdata platform visit (https://culturecreates.github.io/a
 | Condenser |[footlight-condenser](https://gitlab.com/culture-creates/footlight-condenser) | :3000 | |[footlight-condenser](https://footlight-condenser.herokuapp.com) @Heroku |
 | Footlight code snippet - Lambda | [footlight-condenser](https://gitlab.com/culture-creates/footlight-condenser/-/tree/master/lib/assets) | | | [cc_codesnippet_v2](https://us-east-1.console.aws.amazon.com/lambda/home?region=us-east-1#/functions/cc_codesnippet_v2?tab=code) @AWS Lamda
 | Wringer | [footlight-wringer](https://bitbucket.org/culturecreates/footlight-wringer/)| :3009 | | [footlight-wringer](http://footlight-wringer.herokuapp.com) @Heroku |
-| Data-to-RDF Plugin - Google sheets  |[data-to-rdf](https://gitlab.com/culture-creates/data-to-rdf) | | | |
+| Data-to-RDF Plugin - Google sheets  |[artsdata-google-workspace-data-to-rdf](https://github.com/culturecreates/artsdata-google-workspace-data-to-rdf) | | | |
 | Huginn - Agents | [huginn](https://github.com/huginn/huginn) | | | [huginn-staging.herokuapp.com](https://huginn-staging.herokuapp.com) @Heroku | 
 
 
