@@ -6,8 +6,8 @@ This section includes the front-end CMS, the backend Open API and Admin API, the
 
 ## How To 
 
-- [Emergency Response Plan for Footlight-CMS Service Failure](https://docs.google.com/document/d/1cybyjjswTXoGaErD5kSYSACRLUXJbt0xJlFRCldJP0c/edit)
-
+- [Emergency Response for Footlight-CMS Service Failure](https://docs.google.com/document/d/1cybyjjswTXoGaErD5kSYSACRLUXJbt0xJlFRCldJP0c/edit)
+- [Footlight: Backup and emergency restore plans](https://docs.google.com/document/d/1gN9y_mrOY7qZv47OeLNxoSjB8NJX5oeMnDGfY09nuNs/edit#heading=h.stawuovas70h)
 - [Restore Footlight CMS database backup](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-restore-footlight-database-backup)
 - [SSL setup](https://github.com/culturecreates/culture-creates-wiki/wiki/SSL-on-Footlight-Nest.js)
 - [Setup a cloudfront distribution for S3 bucket with SSL](https://github.com/culturecreates/culture-creates-wiki/wiki/Cloudfront-Distribution) 
