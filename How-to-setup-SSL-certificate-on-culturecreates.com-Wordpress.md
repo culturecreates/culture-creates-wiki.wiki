@@ -1,6 +1,6 @@
 Steps:
 1. Log-in to Lightsail https://lightsail.aws.amazon.com/ls/webapp/home/instances
-2. Open an SSH session on the server wordpress-culture-creates-corpo
+2. Open an SSH session on the server wordpress-culture-creates-corpo-2
 3. Run the Bitnami HTTPS Configuration Tool with the command `$ sudo /opt/bitnami/bncert-tool`
 4. Follow the instructions to configure the domains [origin.culturecreates.com www.culturecreates.com culturecreates.com]
 5. Do not use redirection for culturecreates.com to www.culturecreates.com or vice versa
