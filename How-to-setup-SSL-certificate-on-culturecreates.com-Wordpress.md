@@ -12,3 +12,5 @@ Steps:
 ![](https://github.com/culturecreates/culture-creates-wiki/blob/main/Corpo%20Website%20Hosting%20Diagram.drawio.png)
 
 [edit](https://app.diagrams.net/#Hculturecreates%2Fculture-creates-wiki%2Fmain%2FCorpo%20Website%20Hosting%20Diagram.drawio#%7B%22pageId%22%3A%2266U-YrVXCCfPf5cJQVHg%22%7D) 
+
+Note: AWS certificates for the corpo website using Cloudfront are listed in the AWS Certificate Manager for region N. Virginia. and has and ID 579194b9-b0d7-43e9-ae0d-231d90f6a4a7
