@@ -12,6 +12,7 @@ This section includes the front-end CMS, the backend Open API and Admin API, the
 - [SSL setup](https://github.com/culturecreates/culture-creates-wiki/wiki/SSL-on-Footlight-Nest.js)
 - [Setup a cloudfront distribution for S3 bucket with SSL](https://github.com/culturecreates/culture-creates-wiki/wiki/Cloudfront-Distribution) 
 - [How to dump data to csv](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-dump-data-to-csv)
+- [How to setup Aggregator sources and users](https://github.com/culturecreates/culture-creates-wiki/wiki/Aggregator-sources-and-users)
 
 # Footlight Console
 
