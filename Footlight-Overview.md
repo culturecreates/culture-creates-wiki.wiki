@@ -29,3 +29,10 @@ This section is about the older Footlight tools: Console front-end, Condenser, a
 - How to setup a crawler for an event in Condenser - Part 1 of 2 [screen recording](https://youtu.be/1oEmv1448tA)
 - How to setup a crawler to get all events in Condenser - Part 2 of 2  [screen recording](https://youtu.be/N4dTKFSCUDk)
 
+
+# Footlight Aggregator
+
+This section discusses the Footlight aggregator tool, which facilitates ETL processes from various sources to a Content Management System (CMS).
+
+## How To 
+- [How to view aggregator summary]()
