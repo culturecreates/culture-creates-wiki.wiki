@@ -36,4 +36,4 @@ This section discusses the Footlight aggregator tool, which facilitates ETL proc
 
 ## How To 
 - [How to view aggregator summary](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-view-aggregator-run-summary)
-- [Footlight aggregator monitors]()
+- [Footlight aggregator monitors](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-aggregator-monitor)
