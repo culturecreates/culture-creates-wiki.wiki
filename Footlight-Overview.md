@@ -35,4 +35,5 @@ This section is about the older Footlight tools: Console front-end, Condenser, a
 This section discusses the Footlight aggregator tool, which facilitates ETL processes from various sources to a Content Management System (CMS).
 
 ## How To 
-- [How to view aggregator summary]()
+- [How to view aggregator summary](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-view-aggregator-run-summary)
+- [Footlight aggregator monitors]()
