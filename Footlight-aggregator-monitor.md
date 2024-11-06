@@ -1,0 +1,2 @@
+A monitor has been set up in Datadog to track aggregator runs. This monitor notifies the admin when an aggregator run is completed and if there are any errors. In certain exceptional cases, some events may not be imported. In such instances, this monitor will alert the admins to indicate an error in one of the aggregators. 
+The monitor is set up to run every 30 minutes, and if any of the aggregator runs fail, that will be reported to the footlights admins. The monitor can be referred to [here](https://app.datadoghq.com/monitors/157554826).
