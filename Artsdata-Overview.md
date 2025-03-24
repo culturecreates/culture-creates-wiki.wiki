@@ -1,4 +1,4 @@
-This section is specific to how Culture Creates provides services and maintains Artsdata.ca. For general documentation about Artsdata.ca please visit http://artsdata.ca
+This section is specific to how Culture Creates provides services and maintains Artsdata.ca. For general information about Artsdata.ca please visit http://artsdata.ca. You can also visit the [Artsdata data model](https://culturecreates.github.io/artsdata-data-model/architecture/overview.html) documentation.
 
 # Artsdata Maintenance
 
