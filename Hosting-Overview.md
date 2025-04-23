@@ -14,26 +14,31 @@ Large maintenance updates, or updates during the daytime will be scheduled in ad
 
 ## Escalation Procedure
 
-When a service is clearly down and unavailable for over 10 minutes, call the Culture Creates tech support escalation number:
+When a service is clearly down and unavailable for over 10 minutes:
+
+1. If you have access to Culture Creates Slack: add a flashing light siren icon 🚨 to the Footlight CMS channel to alert everyone at Culture Creates.
+2. Call the Culture Creates tech support escalation number:
 
 Call +1-514-316-6976
 
-During daytime hours 9am ET - 5pm ET:
-  1. Forwards to Gregory's cell phone.
-  2. If Gregory does not answer it forwards to Caitlin's cell phone (pending approval from Caitlin)
-  3. If there is no answer, please leave a voice message. This will send an email to the support team with the recording.
 
-During evening hours 5pm ET - 10pm ET:
-   1. Please leave a voice message. This will send an email to the support team with the recording.
-  
-During night hours (day in India) 10pm ET - 9am ET:
-  1. Forwards to support in India to Suhail's cell phone (pending approval from Suhail)
-  2. If there is no answer, please leave a voice message. This will send an email to the support team with the recording.
+
+> During daytime hours 9am ET - 5pm ET:
+>   1. Forwards to Gregory's cell phone.
+>   2. If Gregory does not answer it forwards to Caitlin's cell phone (pending approval from Caitlin)
+>   3. If there is no answer, please leave a voice message. This will send an email to the support team with the recording.
+>
+> During evening hours 5pm ET - 10pm ET:
+>    1. Please leave a voice message. This will send an email to the support team with the recording.
+>   
+> During night hours (day in India) 10pm ET - 9am ET:
+>   1. Forwards to support in India to Suhail's cell phone (pending approval from Suhail)
+>   2. If there is no answer, please leave a voice message. This will send an email to the support team with the recording.
 
 
 ### Incident Reports
 
-For any incident in a product or service please fill out an incident report.
+For any incident in a product or service please fill out an incident report after the incident has been resolved.
 https://github.com/culturecreates/incident-reports
 
 
@@ -45,7 +50,8 @@ For documentation on Artsdata platform visit (https://culturecreates.github.io/a
 
 | Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
-| Artsdata - Website |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | [artsdata-trifid-staging](https://artsdata-trifid-staging.herokuapp.com) @Heroku (CI) | [kg.artsdata.ca](http://kg.artsdata.ca) @Heroku |
+| Artsdata - Website |[artsdata-nebula](https://github.com/culturecreates/artsdata-nebula) | | | [kg.artsdata.ca](http://kg.artsdata.ca) @Heroku |
+| Artsdata - YASGUI |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | | https://artsdata-trifid-production.herokuapp.com/sparql/ @Heroku |
 | Artsdata Data Model - Docs | [artsdata-data-model](https://github.com/culturecreates/artsdata-data-model) | | [culturecreates.github.io](https://culturecreates.github.io/artsdata-data-model/) @GitHub Pages (CI)|
 | Artsdata Ontology - Temporary |[ldfi-ontology](https://gitlab.com/linked-digital-future/ldfi-ontology) | | | [ontology.artsdata.ca](http://ontology.artsdata.ca/Performance) @S3 | 
 | GraphDB - Triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://3.97.145.197:7200) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
@@ -55,7 +61,6 @@ For documentation on Artsdata platform visit (https://culturecreates.github.io/a
 | Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Footlight CMS (Front end) |[footlight-app](https://github.com/culturecreates/footlight-app) | :80 |  http://staging.cms.footlight.io @S3 | http://cms.footlight.io @S3  |
-| OLD Footlight CMS (Front end) |[footlight-admin](https://github.com/culturecreates/footlight-admin) | :80 |  http://staging.oldcms.footlight.io @S3 |  http://oldcms.footlight.io @S3 |
 | Footlight Calendar API (Back end) |[footlight-calendar-api](https://github.com/culturecreates/footlight-calendar-api)  |  :3000|  https://staging.api.cms.footlight.io/api Lightsail: [staging-server-1](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/staging-server-1/connect) Config: 8 GB RAM, 2 vCPUs, 160 GB SSD | https://api.cms.footlight.io/api Lightsail: [production-server-7](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/production-server-7/connect) Config: 8 GB RAM, 2 vCPUs, 160 GB SSD |
 | Footlight Open API (Back end) | |  :3030| https://staging.api.footlight.io/api Lightsail: [staging-server-3](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/staging-server-3/connect) Config: 4 GB RAM, 2 vCPUs, 80 GB SSD| https://api.footlight.io/api Lightsail: [production-server-4](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/production-server-4/connect) Config: 4 GB RAM, 2 vCPUs, 80 GB SSD || Footlight Database (Mongo DB) | |  :27017| Lightsail: [staging-server-1](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/staging-server-1/connect) | Lightsail: [production-server-7](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/production-server-7/connect) |
 | IIIF Image Server |[iiif-image-server](https://github.com/culturecreates/iiif-image-server) | :8182 |   http://3.96.80.223:8182    Lightsail: [staging-server-1](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/staging-server-1/connect) | http://3.96.80.223:8182     Lightsail: [production-server-5](https://lightsail.aws.amazon.com/ls/webapp/ca-central-1/instances/production-server-5/connect)  |
