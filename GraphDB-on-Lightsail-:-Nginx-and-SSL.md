@@ -121,11 +121,10 @@ GraphDB Accounts
 1. ldfi-api
 
 Applications using these users include:
-- Data-to-RDF plugin for Google Sheets (should be switched to Artsdata Databus)
-- LDFI - [Gregory's Sample Data Implementation](https://docs.google.com/spreadsheets/d/1itkgiLM3U0bn7WVVLNZWd2gH8hBptLK5rn_0tBMKgPo/edit#gid=1867189993)
-- Footlight Wringer (should be removed)
-- Artsdata API server
-- Footlight Condenser loads some entities in cache (RDF::Graph.load('https://db.artsdata.ca/repositories/artsdata/statements?context= [culture creates curated graphs for Place, Person and Organization]')
+- Artsdata API server (Github)
+- Nebula (Github)
+
+In the past the Data-to-RDF spreadsheet plugin used is as well but this has been discontinued.
 
 Renew Lets Encrypt SSL Certificates
 =========================
