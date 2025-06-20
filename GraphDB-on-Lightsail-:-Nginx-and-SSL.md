@@ -4,12 +4,31 @@ Setup Steps from Scratch
 How to setup GraphDB on Lightsail from scratch.  For details see the sections below.
 
 1. Create new Ubuntu instance on Lightsail
+2. Setup firewall rules (see below)
 1. Install Docker
 1. Install GraphDB using `docker-compose` (see https://github.com/culturecreates/graphdb-docker-compose). The image is on Docker's [culture creates corporate account](https://hub.docker.com/repository/docker/culturecreatesorg/graphdb).
 1. Install Nginx
 1. Install SSL certificate
 1. Configure Nginx to point to GraphDB for both regular and SSL traffic
 1. Copy ontologies into GraphDB from Culture Creates GitHub or load Artsdata dump
+
+
+LightSail Firewall
+=============
+
+The simplest way to run GraphDB is without Nginx and HTTPS. Open a Custom TCP port:7200 and use the public IP address with port to run the workbench.
+
+To use GraphDB with SSL you must setup an HTTPS rule and configure Nginx proxy_pass.
+
+Setup IPv4 rules:
+
+- HTTP  TCP port:80
+- HTTPS TCP port:443
+
+You can also setup a monitoring access (optional)
+- Custom TCP port:7200 restricted to IP of monitor ie. 24.200.118.209
+
+A static IP address should be used for public and the private IP is used in the Nginx config.
 
 Nginx
 ======
