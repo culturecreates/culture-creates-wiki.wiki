@@ -13,7 +13,7 @@ How to setup GraphDB on Lightsail from scratch.  For details see the sections be
 1. Create 'artsdata' repository in GraphDB and load data dump 
   - create using artsdata-config.ttl (300 seconds Query timeout, 10000 limit query results, OWL-Horst, enable context index)
   - be sure to load ontologies using config `owlim:imports “https://schema.org/version/latest/schemaorg-current-http.nq”;` See [GraphDB article](https://graphdb.ontotext.com/documentation/9.6/free/delete-optimisations.html) 
-  - load lastest data dump (.brf works best)
+  - load latest data dump from [S3](https://ca-central-1.console.aws.amazon.com/s3/buckets/artsdata-backups?region=ca-central-1&bucketType=general&tab=objects) (.brf works best)
 
 
 
