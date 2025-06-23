@@ -10,7 +10,19 @@ How to setup GraphDB on Lightsail from scratch.  For details see the sections be
 1. Install Nginx
 1. Install SSL certificate
 1. Configure Nginx to point to GraphDB for both regular and SSL traffic
-1. Copy ontologies into GraphDB from Culture Creates GitHub or load Artsdata dump
+1. Create 'artsdata' repository in GraphDB and load data dump 
+  - create using artsdata-config.ttl (300 seconds Query timeout, 10000 limit query results, OWL-Horst, enable context index)
+  - be sure to load ontologies using config `owlim:imports “https://schema.org/version/latest/schemaorg-current-http.nq”;` See [GraphDB article](https://graphdb.ontotext.com/documentation/9.6/free/delete-optimisations.html) 
+  - load lastest data dump (.brf works best)
+
+
+
+
+
+
+
+
+
 
 
 LightSail Firewall
