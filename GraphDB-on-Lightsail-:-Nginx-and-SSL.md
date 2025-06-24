@@ -16,15 +16,6 @@ How to setup GraphDB on Lightsail from scratch.  For details see the sections be
   - load latest data dump from [S3](https://ca-central-1.console.aws.amazon.com/s3/buckets/artsdata-backups?region=ca-central-1&bucketType=general&tab=objects) (.brf works best)
 
 
-
-
-
-
-
-
-
-
-
 LightSail Firewall
 =============
 
@@ -36,9 +27,6 @@ Setup IPv4 rules:
 
 - HTTP  TCP port:80
 - HTTPS TCP port:443
-
-You can also setup a monitoring access (optional)
-- Custom TCP port:7200 restricted to IP of monitor ie. 24.200.118.209
 
 A static IP address should be used for public and the private IP is used in the Nginx config.
 
