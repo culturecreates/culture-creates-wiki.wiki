@@ -118,9 +118,9 @@ GraphDB Accounts
 =======
  Setup accounts using existing passwords so the applications will be able to continue working:
 1. artsdata-api
-1. ldfi-api
+1. admin (and individual admin accounts)
 
-Applications using these users include:
+Applications using artsdata-api user include:
 - Artsdata API server (Github)
 - Nebula (Github)
 
