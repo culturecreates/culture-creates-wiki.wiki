@@ -116,15 +116,20 @@ Check the config
 
 GraphDB Accounts
 =======
- Setup accounts using existing passwords so the applications will be able to continue working:
+ Setup accounts using existing secret passwords (not the default 'root' password) so the applications will be able to continue working:
 1. artsdata-api
-1. admin (and individual admin accounts)
+1. admin
+1. optional individual admin accounts
 
-Applications using artsdata-api user include:
-- Artsdata API server (Github)
-- Nebula (Github)
+Applications using artsdata-api user account include:
+- Artsdata API server (artsdata-api repo in Github - check rails credentials.yml.enc)
+- Nebula (nebula repo in Github - check rails credentials.yml.enc)
 
 In the past the Data-to-RDF spreadsheet plugin used is as well but this has been discontinued.
+
+Complete the setup by activating security and unauthorized edits:
+1. turn on "security"
+2. turn on "free access" and configure Free Access Settings to make the artsdata repository "read only"
 
 Renew Lets Encrypt SSL Certificates
 =========================
