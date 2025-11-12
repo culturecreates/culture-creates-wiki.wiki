@@ -118,7 +118,7 @@ GraphDB Accounts
 =======
  Setup accounts using existing secret passwords (not the default 'root' password) so the applications will be able to continue working:
 1. artsdata-api
-1. Artsdata-recon
+1. artsdata-recon
 1. admin
 1. optional individual admin accounts
 
