@@ -57,7 +57,7 @@ Check the config
 
           # Configure which address the request is proxied to
 
-          proxy_pass http://172.26.14.236:7200/;
+          proxy_pass http://localhost:7200/;
 
           # Set the security headers
 
@@ -102,7 +102,7 @@ Check the config
 
           # Configure which address the request is proxied to
 
-          proxy_pass          http://172.26.14.236:7200;
+          proxy_pass          http://localhost:7200;
 
           # Set the security headers
 
