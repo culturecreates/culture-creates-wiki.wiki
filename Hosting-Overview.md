@@ -73,9 +73,9 @@ For documentation on Artsdata platform visit (https://culturecreates.github.io/a
 | -- | -- | -- | -- | -- | 
 | Capacitor - Front end |  [capacitor-app](https://github.com/culturecreates/capacitor-app) |  :4200 | [capacitor-frontend-staging](http://capacitor-frontend-staging.herokuapp.com) @Heroku or  (http://3.96.80.223:4200) @Lightsail | [capacitor.culturecreates.com](http://capacitor.culturecreates.com) @Heroku |
 | Capacitor - Back end | [capacitor-api](https://github.com/culturecreates/capacitor-api) | :3000 | (http://3.96.80.223:3000) @Lightsail | [api.capacitor.culturecreates.com](http://api.capacitor.culturecreates.com) @EC2 |
-| Footlight Console |[artsdata-console](https://gitlab.com/culture-creates/artsdata-console) | :3001 | | [console.artsdata.ca](https://console.artsdata.ca) @Heroku |
-| Footlight Console - CAPACOA skin |[footlight-console](https://gitlab.com/linked-digital-future/footlight-console)| :3001 | | | |
-| Condenser |[footlight-condenser](https://gitlab.com/culture-creates/footlight-condenser) | :3000 | |[footlight-condenser](https://footlight-condenser.herokuapp.com) @Heroku |
+| Footlight Console |[footlight-console](https://github.com/culturecreates/footlight-console) | :3001 | | [console.footlight.io](https://console.footlight.io) @Heroku |
+| Footlight Console - CAPACOA skin |[linked-digital-future/footlight-console](https://gitlab.com/linked-digital-future/footlight-console)| :3001 | | | |
+| Condenser |[footlight-condenser](https://github.com/culturecreates/footlight-condenser) | :3000 | |[footlight-condenser](https://footlight-condenser.herokuapp.com) @Heroku |
 | Footlight code snippet - Lambda | [footlight-condenser](https://gitlab.com/culture-creates/footlight-condenser/-/tree/master/lib/assets) | | | [cc_codesnippet_v2](https://us-east-1.console.aws.amazon.com/lambda/home?region=us-east-1#/functions/cc_codesnippet_v2?tab=code) @AWS Lamda
 | Wringer | [footlight-wringer](https://bitbucket.org/culturecreates/footlight-wringer/)| :3009 | | [footlight-wringer](http://footlight-wringer.herokuapp.com) @Heroku |
 | Data-to-RDF Plugin - Google sheets  |[artsdata-google-workspace-data-to-rdf](https://github.com/culturecreates/artsdata-google-workspace-data-to-rdf) | | | |
