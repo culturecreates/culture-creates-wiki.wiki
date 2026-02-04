@@ -50,12 +50,14 @@ For documentation on Artsdata platform visit (https://culturecreates.github.io/a
 
 | Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
-| Artsdata - Website |[artsdata-nebula](https://github.com/culturecreates/artsdata-nebula) | | | [kg.artsdata.ca](http://kg.artsdata.ca) @Heroku |
-| Artsdata - YASGUI |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | | https://artsdata-trifid-production.herokuapp.com/sparql/ @Heroku |
-| Artsdata Data Model - Docs | [artsdata-data-model](https://github.com/culturecreates/artsdata-data-model) | | [culturecreates.github.io](https://culturecreates.github.io/artsdata-data-model/) @GitHub Pages (CI)|
+| Artsdata - Nebula |[artsdata-nebula](https://github.com/culturecreates/artsdata-nebula) | |  [staging.kg.artsdata.ca](https://staging.kg.artsdata.ca) @Heroku user:artsdata pass:staging | [kg.artsdata.ca](https://kg.artsdata.ca) @Heroku |
+| Artsdata - Trifid/YASGUI |[artsdata-trifid](https://github.com/culturecreates/artsdata-trifid) | | | https://artsdata-trifid-production.herokuapp.com/sparql/ @Heroku |
+| Artsdata Data Model - Docs | [artsdata-data-model](https://github.com/culturecreates/artsdata-data-model) | | | [docs.artsdata.ca](https://docs.artsdata.ca) @GitHub Pages (CI) |
 | Artsdata Ontology - Temporary |[ldfi-ontology](https://gitlab.com/linked-digital-future/ldfi-ontology) | | | [ontology.artsdata.ca](http://ontology.artsdata.ca/Performance) @S3 | 
-| GraphDB - Triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | (http://3.97.145.197:7200) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
-| Artsdata API - Back end |[artsdata-api](https://github.com/culturecreates/artsdata-api) | :3003 | [artsdata-api-staging](https://artsdata-api-staging.herokuapp.com/) @Heroku | [api.artsdata.ca](http://api.artsdata.ca) @Heroku  |
+| GraphDB - Triple store | [graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | [staging.db.artsdata.ca](https://staging.db.artsdata.ca) @Lightsail | [db.artsdata.ca](https://db.artsdata.ca) @Lightsail |
+| Artsdata API  |[artsdata-api](https://github.com/culturecreates/artsdata-api) | :3005 | [staging.api.artsdata.ca](https://staging.api.artsdata.ca/) @Heroku | [api.artsdata.ca](http://api.artsdata.ca) @Heroku  |
+| Reconciliation API |[artsdata-reconciliation](https://github.com/culturecreates/artsdata-reconciliation) |  | [staging-recon.artsdata.ca](https://staging-recon.artsdata.ca/) @Heroku | [recon.artsdata.ca](http://recon.artsdata.ca) @Heroku  |
+| iCal API |[artsdata-ical](https://github.com/culturecreates/artsdata-ical) |  | | [ical.artsdata.ca](https://ical.artsdata.ca/api) @Heroku  |
 
 ## Footlight CMS
 | Name | Source Control | Dev Ports | Staging | Production |
