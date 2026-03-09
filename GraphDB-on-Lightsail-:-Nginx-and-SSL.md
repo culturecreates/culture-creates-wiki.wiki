@@ -38,81 +38,121 @@ Reference [tutorial](https://www.digitalocean.com/community/tutorials/how-to-sec
 Check the config
 `$ cat /etc/nginx/sites-available/db.artsdata.ca.conf `
 
-    server {
-        listen 80;
-        server_name db.artsdata.ca;
+```
+map $http_user_agent $artsdata_timeout {
+    "~artsdata\.ca" 300;
+    default 5;
+}
 
-        # Set max request size to fix 413 Request Entity Too Large
+# Map to determine if timeout should be appended for GET /repositories/artsdata
+map "$request_method|$uri" $timeout_append {
+    default "";
+    ~^GET\|/repositories/artsdata$ "&timeout=$artsdata_timeout";
+}
 
-        client_max_body_size 10M;
+server {
+    listen 80;
+    server_name db.artsdata.ca;
+
+    # Set max request size to fix 413 Request Entity Too Large
+
+    client_max_body_size 10M;
     
-        location / {
+    # Serve robots.txt directly
+        # Direct path to the robots.txt file
+    location = /robots.txt {
+        alias /var/www/html/robots.txt;
+        access_log off;
+        log_not_found off;
+    }
+    
+ 
+    location / {
 
-          # Set the proxy headers
+        # Set the proxy headers
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    
+        # Configure which address the request is proxied to
+        proxy_pass http://localhost:7200;
 
-          proxy_set_header Host $host;
-          proxy_set_header X-Real-IP $remote_addr;
-          proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-          proxy_set_header X-Forwarded-Proto $scheme;
-
-          # Configure which address the request is proxied to
-
-          proxy_pass http://localhost:7200/;
-
-          # Set the security headers
-
-          add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"; #HSTS
-          add_header X-Frame-Options DENY; #Prevents clickjacking
-          add_header X-Content-Type-Options nosniff; #Prevents mime sniffing
-          add_header X-XSS-Protection "1; mode=block"; #Prevents cross-site scripting attacks
-          add_header Referrer-Policy "origin"; #Idk what this actually does";
-        }
+        # Set the security headers
+        add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"; #HSTS
+        add_header X-Frame-Options DENY; #Prevents clickjacking
+        add_header X-Content-Type-Options nosniff; #Prevents mime sniffing
+        add_header X-XSS-Protection "1; mode=block"; #Prevents cross-site scripting attacks
+        add_header Referrer-Policy "origin"; #Idk what this actually does";
     }
 
-    server {
-        listen 443;
-        server_name db.artsdata.ca;
+}
 
-        # SSL configuration
-        
-        ssl_certificate /etc/letsencrypt/live/db.artsdata.ca/fullchain.pem; # managed by Certbot
-        ssl_certificate_key /etc/letsencrypt/live/db.artsdata.ca/privkey.pem; # managed by Certbot
-        ssl on;
-        ssl_session_cache  builtin:1000  shared:SSL:10m;
-        ssl_protocols  TLSv1 TLSv1.1 TLSv1.2;
-        ssl_ciphers HIGH:!aNULL:!eNULL:!EXPORT:!CAMELLIA:!DES:!MD5:!PSK:!RC4;
-        ssl_prefer_server_ciphers on;
+server {
+    listen 443;
+    server_name db.artsdata.ca;
 
-        # Set the access log location
-        
-        access_log            /var/log/nginx/db.artsdata.ca.access.log;
+    # SSL configuration
+    ssl_certificate /etc/letsencrypt/live/db.artsdata.ca/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/db.artsdata.ca/privkey.pem; # managed by Certbot
+    ssl on;
+    ssl_session_cache  builtin:1000  shared:SSL:10m;
+    ssl_protocols  TLSv1 TLSv1.1 TLSv1.2;
+    ssl_ciphers HIGH:!aNULL:!eNULL:!EXPORT:!CAMELLIA:!DES:!MD5:!PSK:!RC4;
+    ssl_prefer_server_ciphers on;
 
-        # Set max request size to fix 413 Request Entity Too Large
-        
-        client_max_body_size 10M; 
-        
-        location / {
+    # Set the access log location
+    access_log            /var/log/nginx/db.artsdata.ca.access.log;
 
-          # Set the proxy headers
+    # Set max request size to fix 413 Request Entity Too Large
+    client_max_body_size 10M;
 
-          proxy_set_header        Host $host;
-          proxy_set_header        X-Real-IP $remote_addr;
-          proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
-          proxy_set_header        X-Forwarded-Proto $scheme;
-
-          # Configure which address the request is proxied to
-
-          proxy_pass          http://localhost:7200;
-
-          # Set the security headers
-
-          add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"; #HSTS
-          add_header X-Frame-Options DENY; #Prevents clickjacking
-          add_header X-Content-Type-Options nosniff; #Prevents mime sniffing
-          add_header X-XSS-Protection "1; mode=block"; #Prevents cross-site scripting attacks
-          add_header Referrer-Policy "origin"; #Idk what this actually does";
-        }
+    # Serve robots.txt directly
+     location = /robots.txt {
+        alias /var/www/html/robots.txt;
+        access_log off;
+        log_not_found off;
     }
+
+    location = /repositories/artsdata {
+        # Set the proxy headers
+        proxy_set_header        Host $host;
+        proxy_set_header        X-Real-IP $remote_addr;
+        proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header        X-Forwarded-Proto $scheme;
+
+        proxy_pass http://localhost:7200$uri?$args$timeout_append;
+
+        # Set the security headers
+        add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload";#HSTS
+        add_header X-Frame-Options DENY; #Prevents clickjacking
+        add_header X-Content-Type-Options nosniff; #Prevents mime sniffing
+        add_header X-XSS-Protection "1; mode=block"; #Prevents cross-site scripting attacks
+        add_header Referrer-Policy "origin"; #Idk what this actually does";
+    }
+    
+    location / {
+
+        # Set the proxy headers
+        proxy_set_header        Host $host;
+        proxy_set_header        X-Real-IP $remote_addr;
+        proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header        X-Forwarded-Proto $scheme;
+
+        # Configure which address the request is proxied to
+        proxy_pass http://localhost:7200;
+
+        # Set the security headers
+        add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload";#HSTS
+        add_header X-Frame-Options DENY; #Prevents clickjacking
+        add_header X-Content-Type-Options nosniff; #Prevents mime sniffing
+        add_header X-XSS-Protection "1; mode=block"; #Prevents cross-site scripting attacks
+        add_header Referrer-Policy "origin"; #Idk what this actually does";
+    }
+
+
+}
+```
 
 GraphDB Accounts
 =======
