@@ -16,7 +16,7 @@ Large maintenance updates, or updates during the daytime will be scheduled in ad
 
 When a service is clearly down and unavailable for over 10 minutes:
 
-1. If you have access to Culture Creates Slack: add a flashing light siren icon 🚨 to the Footlight CMS channel to alert everyone at Culture Creates.
+1. If you have access to Culture Creates Slack: add a flashing light (:rotating light:) siren icon 🚨 to the Footlight CMS channel to alert everyone at Culture Creates.
 2. Call the Culture Creates tech support escalation number:
 
 Call +1-514-316-6976
