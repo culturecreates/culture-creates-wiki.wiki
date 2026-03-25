@@ -1,4 +1,4 @@
-<html><head></head><body><h1>How to Backup and Restore Artsdata Core Graph</h1>
+<html><head></head><body>
 <p>This page documents the automated backup process for the Artsdata core graph (<code>http://kg.artsdata.ca/core</code>) stored in GraphDB, and how to restore from a backup if needed.</p>
 <hr>
 <h2>Overview</h2>
