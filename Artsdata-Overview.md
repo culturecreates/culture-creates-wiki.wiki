@@ -9,3 +9,6 @@ This section is specific to how Culture Creates provides services and maintains 
 [CAPACOA Member Directory: Adding a missing Artsdata ID](https://github.com/culturecreates/culture-creates-wiki/wiki/CAPACOA-Member-Directory:-Adding-a-missing-Artsdata-ID)
 
 [GraphDB-on-Lightsail](https://github.com/culturecreates/culture-creates-wiki/wiki/GraphDB-on-Lightsail-:-Nginx-and-SSL)
+
+[How to backup and restore Artsdata core graph
+](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-backup-and-restore-Artsdata-core-graph)
