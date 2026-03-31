@@ -6,7 +6,7 @@
   |  
 -- | --
 What is backed up | Named graph http://kg.artsdata.ca/core from the artsdata repository
-GraphDB instance | db.artsdata.ca (production), staging.db.artsdata.ca (staging)
+GraphDB instance | db.artsdata.ca (production)
 Frequency | Daily
 Format | Turtle-star (.ttls), gzip compressed (.ttls.gz)
 Storage | AWS S3 — bucket artsdata-graphdb-backups, region ca-central-1
@@ -18,8 +18,7 @@ Automation | GitHub Actions workflow
 <h3>Manual trigger</h3>
 <p>When triggering manually via <code>workflow_dispatch</code>, you must provide the <code>graphdb_host</code> input:</p>
 <ul>
-<li><code>staging.db.artsdata.ca</code> — for testing against staging</li>
-<li><code>db.artsdata.ca</code> — for production (this is also the default for the scheduled cron)</li>
+<li><code>db.artsdata.ca</code> — for production (this is default for the scheduled cron)</li>
 </ul>
 <hr>
 <h2>Restore Process</h2>
