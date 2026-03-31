@@ -13,7 +13,7 @@ Storage | AWS S3 — bucket artsdata-graphdb-backups, region ca-central-1
 Automation | GitHub Actions workflow
 
 <h3>Workflow</h3>
-<p>https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml</p>
+<p>[backup-artsdata-core-graph.yml](https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml)</p>
 <h3>Schedule</h3>
 <p>Runs daily at <strong>6:00 AM UTC</strong> via cron. Can also be triggered manually via <code>workflow_dispatch</code>.</p>
 <h3>Manual trigger</h3>
