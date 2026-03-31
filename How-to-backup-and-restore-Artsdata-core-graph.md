@@ -13,12 +13,8 @@ Storage | AWS S3 — bucket artsdata-graphdb-backups, region ca-central-1
 Automation | GitHub Actions workflow
 
 <h3>Workflow</h3>
-[[text](https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml)](https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml)
-<h3>Manual trigger</h3>
-<p>When triggering manually via <code>workflow_dispatch</code>, you must provide the <code>graphdb_host</code> input:</p>
-<ul>
-<li><code>db.artsdata.ca</code> — for production (this is default for the scheduled cron)</li>
-</ul>
+[https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml](https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml)
+
 <hr>
 <h2>Restore Process</h2>
 <p>To restore the core graph from a backup:</p>
