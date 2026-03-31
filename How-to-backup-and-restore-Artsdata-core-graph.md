@@ -13,7 +13,7 @@ Storage | AWS S3 — bucket artsdata-graphdb-backups, region ca-central-1
 Automation | GitHub Actions workflow
 
 ### Workflow
-https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml
+[backup-artsdata-core-graph.yml](https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml)
 
 <hr>
 <h2>Restore Process</h2>
