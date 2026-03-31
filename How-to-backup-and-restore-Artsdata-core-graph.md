@@ -12,8 +12,8 @@ Format | Turtle-star (.ttls), gzip compressed (.ttls.gz)
 Storage | AWS S3 — bucket artsdata-graphdb-backups, region ca-central-1
 Automation | GitHub Actions workflow
 
-<h3>Workflow</h3>
-[https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml](https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml)
+### Workflow
+https://github.com/culturecreates/graphdb-docker-compose/blob/main/.github/workflows/backup-artsdata-core-graph.yml
 
 <hr>
 <h2>Restore Process</h2>
