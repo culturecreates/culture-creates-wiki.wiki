@@ -48,7 +48,7 @@ Automation | GitHub Actions workflow
 <hr>
 <h2>Notes</h2>
 <ul>
-<li>The backup uses the GraphDB <strong>statements API</strong> — no server-side access or GraphDB admin credentials are required. The endpoint is publicly accessible.</li>
+<li>The backup uses the GraphDB <strong>GET /repositories/artsdata/statements</strong> API — no server-side access or GraphDB admin credentials are required. The endpoint is publicly accessible.</li>
 <li>The file format is <strong>Turtle-star</strong> (<code>.ttls</code>), which supports RDF-star but does not preserve named graph context inside the file. This is intentional — the graph is always restored explicitly into <code>http://kg.artsdata.ca/core</code>.</li>
 <li>Compression via <code>gzip</code> reduces file size by approximately 70–80%.</li>
 <li>The IAM user used for S3 access has minimal permissions: <code>PutObject</code>, <code>GetObject</code>, <code>ListBucket</code>, <code>DeleteObject</code> scoped to <code>artsdata-graphdb-backups</code> only.</li>
