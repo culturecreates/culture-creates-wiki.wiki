@@ -9,13 +9,11 @@ This workflow runs weekly across the entire CultureCreates organisation to detec
 
 ## Required Secret
 The workflow needs an organisation-level PAT stored as a repository secret:
-<div class="overflow-x-auto w-full px-2 mb-6">
+
 Secret Name | Scope Required | Purpose
 -- | -- | --
 ORG_PAT | repo | Read repos and workflow states across the org
 
-</div>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"></p>
 
 The default GITHUB_TOKEN cannot read other repositories in the organisation, so a PAT belonging to an org member is required. Set it under Settings → Secrets and variables → Actions in the host repo.
 
