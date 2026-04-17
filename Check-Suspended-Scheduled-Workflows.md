@@ -2,9 +2,10 @@
 
 GitHub automatically disables scheduled workflows (cron) in repositories that have had no commit activity for 60 days. This silently stops data exports and crawls without any notification.
 
-This workflow runs weekly across the entire CultureCreates organisation to detect any scheduled workflow that has been auto-suspended by GitHub, and fails loudly so the team is notified before data pipelines are affected.
+This workflow runs weekly across the entire `CultureCreates` organisation to detect any scheduled workflow that has been auto-suspended by GitHub. When a suspended workflow is found, it is automatically re-enabled. The workflow then exits with failure so GitHub sends an email notification to repository watchers — making them aware that a suspension occurred, even though it has already been fixed. The email links directly back to the run where the summary and artifact provide the full details.
 
-## Workflow file
+
+## Workflow File
 [https://github.com/culturecreates/tech-support-tickets/blob/main/.github/workflows/check-suspended-workflows.yml](https://github.com/culturecreates/tech-support-tickets/blob/main/.github/workflows/check-suspended-workflows.yml)
 
 ## Required Secret
@@ -18,22 +19,33 @@ ORG_PAT | repo | Read repos and workflow states across the org
 The default GITHUB_TOKEN cannot read other repositories in the organisation, so a PAT belonging to an org member is required. Set it under Settings → Secrets and variables → Actions in the host repo.
 
 
+---
+ 
 ## What It Does
  
-1. Pages through all repositories in the `culturecreates` org via the GitHub API.
-2. For each repo, fetches all workflow definitions and reads the raw `.yml` file to confirm a `schedule:` trigger is present — only cron-based workflows are checked.
-3. Reads the workflow `state` from the GitHub API. GitHub sets this to `disabled_inactivity` when it auto-suspends a scheduled workflow.
-4. Fetches the timestamp of the last run for each cron workflow.
-5. Produces a **GitHub Actions summary** visible directly in the Actions tab — no download needed.
-6. Uploads a **`suspended_workflows_report.json`** artifact retained for 90 days.
-7. **Exits with failure (`exit 1`) if any suspended workflow is found**, causing GitHub to mark the run as failed and send a notification to watchers.
+1. **Fetches all repositories** in the `culturecreates` org via the GitHub API (paginated, handles orgs with more than 100 repos)
+2. **Fetches all workflows** for each repo
+3. **Filters to scheduled workflows only** — reads the raw workflow `.yml` file and checks for a `schedule:` trigger, skipping any workflow that does not use cron
+4. **Checks the workflow state** — GitHub sets the state to `disabled_inactivity` when it auto-suspends a scheduled workflow
+5. **Re-enables suspended workflows** automatically via the GitHub API (`PUT /actions/workflows/{id}/enable`)
+6. **Fetches the last run timestamp** for each cron workflow
+7. **Writes a GitHub Actions summary** — visible directly in the Actions tab, no download needed
+8. **Uploads a JSON artifact** — retained for 90 days, consumable by downstream tools (e.g. Nebula/Databus)
+9. **Exits with failure (`exit 1`)** if any suspended workflows were found — even if they were successfully re-enabled — so GitHub sends an email notification to watchers
+---
  
 ## Exit Behaviour
+
+| Outcome | Exit Code | Run Status | Email Sent |
+|---------|-----------|------------|------------|
+| All scheduled workflows are active | `0` | ✅ Success | No |
+| One or more workflows were suspended (re-enabled or not) | `1` | ❌ Failure | Yes |
  
-| Outcome | Exit Code | Run Status |
-|---------|-----------|------------|
-| All scheduled workflows are active | `0` | Success |
-| One or more workflows are suspended | `1` | Failed |
+The failure exit is intentional. Re-enabling a suspended workflow fixes the immediate problem, but the team still needs to know it happened — since it indicates a repo has had no commit activity for an extended period. The email notification links back to this run where the full context is available.
+ 
+> The JSON artifact is always uploaded regardless of the exit code (`if: always()`), so the report is available even on a failed run.
+
+---
 
 ### Actions Summary (inline, no download needed)
  
