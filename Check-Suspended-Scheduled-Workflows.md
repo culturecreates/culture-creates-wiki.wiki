@@ -67,6 +67,7 @@ The failure exit is intentional. Re-enabling a suspended workflow fixes the imme
       "workflow_id": "12345678",
       "path": ".github/workflows/crawl.yml",
       "state": "disabled_inactivity",
+      "reenable_status": "re-enabled",
       "last_run": "2025-10-01T03:00:00Z",
       "url": "https://github.com/culturecreates/another-repo/actions/workflows/crawl.yml"
     }
