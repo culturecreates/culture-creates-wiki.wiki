@@ -55,25 +55,43 @@ server {
     listen 80;
     server_name db.artsdata.ca;
 
+    # Set max request size to fix 413 Request Entity Too Large
+
     client_max_body_size 10M;
-    
+
     # ACME challenge path for automated Let's Encrypt renewals
     location /.well-known/acme-challenge/ {
         root /var/www/html;
         allow all;
     }
-
-    # Serve robots.txt directly if requested via HTTP
+    
+    # Serve robots.txt directly
+        # Direct path to the robots.txt file
     location = /robots.txt {
         alias /var/www/html/robots.txt;
         access_log off;
         log_not_found off;
     }
     
-    # Redirect all other HTTP traffic cleanly to HTTPS
+ 
     location / {
-        return 301 https://$host$request_uri;
+
+        # Set the proxy headers
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    
+        # Configure which address the request is proxied to
+        proxy_pass http://localhost:7200;
+
+        # Set the security headers
+        add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"; #HSTS
+        add_header X-Frame-Options DENY; #Prevents clickjacking
+        add_header X-Content-Type-Options nosniff; #Prevents mime sniffings
+        add_header Referrer-Policy "origin"; #Idk what this actually does";
     }
+
 }
 
 # 3. HTTPS Server Block (Securely handles application traffic)
