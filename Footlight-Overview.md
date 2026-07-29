@@ -14,6 +14,9 @@ This section includes the front-end CMS, the backend Open API and Admin API, the
 - [How to dump data to csv](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-dump-data-to-csv)
 - [How to setup Aggregator sources and users](https://github.com/culturecreates/culture-creates-wiki/wiki/Aggregator-sources-and-users)
 
+## Scripts
+- [Link or unlink entities between the CMS and Artsdata.](https://github.com/culturecreates/culture-creates-wiki/wiki/Link-or-unlink-entities-between-the-CMS-and-Artsdata-entities).
+
 # Footlight Console
 
 This section is about the older Footlight tools: Console front-end, Condenser, and Wringer.
