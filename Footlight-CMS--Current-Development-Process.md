@@ -123,11 +123,22 @@ The process of Extracting, Transforming, and Loading (ETL) pipelines in the CMS 
 - Transformed data in Turtle format is uploaded to the artsdata database using the HTTP POST API provided at <http://api.artsdata.ca/databus/>.
 ### <a name="_z2iftpccqgoq"></a>**Workflows:**
 
-**Export Tout Culture calendar to Artsdata:** Workflow to export entities from the calendar Tout-Culture to Artsdata.
+**Export Tout Culture Calendar to Artsdata:** This workflow exports for exporting entities from the Tout Culture calendar to Artsdata.
 
-**Export Signe Laval calendar to Artsdata:** Workflow to export entities from the calendar Signe-Laval to Artsdata.
+**Export Signe Laval Calendar to Artsdata:** This workflow exports entities from the Signe Laval calendar to Artsdata.
 
-**Export Culture Mauricie calendar to Artsdata:** Workflow to export entities from the calendar Culture Mauricie to Artsdata.
+**Export Culture Mauricie (DICI.ca) Calendar to Artsdata:** This workflow exports entities from the DICI.ca calendar to Artsdata.
+
+**Export ArtscCultureNB Calendar to Artsdata:** This workflow exports entities from the ArtscCultureNB calendar to Artsdata.
+
+**Export Indigenous Performances Calendar to Artsdata:** This workflow exports entities from the Indigenous Performances calendar to Artsdata.
+
+**Export NAC Osaka Calendar to Artsdata:** This workflow exports entities from the NAC Osaka calendar to Artsdata.
+
+**Export Tourisme Mauricie Calendar to Artsdata:** This workflow exports entities from the Tourisme Mauricie calendar to Artsdata.
+
+### Schedule ###  
+These workflows are scheduled daily.
 
 
 ## <a name="_lwrktucqex2k"></a>**Aggregator**
