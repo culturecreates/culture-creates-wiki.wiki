@@ -1,5 +1,3 @@
-Linking / Unlinking Artsdata entities in the CMS
-
 Script:
 
 [This script](https://github.com/culturecreates/footlight-aggregator/blob/main/script/sync-artsdata-ids/sync-artsdata-ids.py) syncs URIs in CMS by running SPARQL queries on Artsdata.
