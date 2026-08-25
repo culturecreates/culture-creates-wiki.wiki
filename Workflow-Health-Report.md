@@ -32,12 +32,12 @@ Everything the job produces is committed back into the [`tech-support-tickets`](
 
 **Locally** — for testing or a one-off run:
 
-\`\`\`bash
+```bash
 bundle install
 export GH_TOKEN=<a token with read access to Actions data in both orgs>
 bundle exec ruby workflow_health_report/collect_and_aggregate.rb   # fetch + update data/
 bundle exec ruby workflow_health_report/build_report.rb            # write reports/<YYYY-MM>.md
-\`\`\`
+```
 
 `build_report.rb` also prints the report to stdout, so you can preview it in the terminal.
 
