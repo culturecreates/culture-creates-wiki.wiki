@@ -111,7 +111,7 @@ All `*.footlight.io` hostnames are proxied by Cloudflare, so DNS does not show t
 | Name | Source Control | Dev Ports | Staging | Production |
 | -- | -- | -- | -- | -- | 
 | Culture In-Time  |[culture-intime](https://github.com/culturecreates/Culture-inTime)|:3000 | https://culture-intime-staging.herokuapp.com @Heroku |https://culture-intime-production.herokuapp.com @Heroku |
-| Culture In-Time GraphDb  |[graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | No longer hosted (as of 2026-11-08 there is no Lightsail instance; static IP 99.79.129.47 is unattached) | No longer hosted (see staging) |
+| Culture In-Time GraphDb  |[graphdb-docker](https://github.com/culturecreates/graphdb-docker) | :7200 | No longer hosted (the Lightsail instance is gone; its static IP 99.79.129.47 was released on 2026-11-08) | No longer hosted (see staging) |
 | Culture Porter - Mobile App | [culture-app](https://bitbucket.org/culturecreates/culture-app) |||
 | Artbi - Curated Events | [culture-porter](https://bitbucket.org/culturecreates/culture-porter) |||
 | NAC Chat Bot - DialogAI | [nac-bot-fulfillment](https://bitbucket.org/culturecreates/nac-bot-fulfillment/)
