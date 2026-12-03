@@ -6,7 +6,7 @@ This section includes the front-end CMS, the backend Open API and Admin API, the
 
 ## How To 
 - [Pricing (work in progress)](https://docs.google.com/document/d/1r4bYbqE35-G9D_vBoyC8EzKaeT7HEefY/edit)
-
+- [Send a CMS calendar to Artsdata](https://github.com/culturecreates/artsdata-planet-footlight)
 - [Emergency Response for Footlight-CMS Service Failure](https://docs.google.com/document/d/1cybyjjswTXoGaErD5kSYSACRLUXJbt0xJlFRCldJP0c/edit)
 - [Footlight: Backup and emergency restore plans](https://docs.google.com/document/d/1gN9y_mrOY7qZv47OeLNxoSjB8NJX5oeMnDGfY09nuNs/edit#heading=h.stawuovas70h)
 - [Restore Footlight CMS database backup](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-restore-footlight-database-backup)
