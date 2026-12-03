@@ -5,6 +5,7 @@ Overview of all Footlight related topics, guides and "How To" including Footligh
 This section includes the front-end CMS, the backend Open API and Admin API, the database and the Footlight Aggregator.
 
 ## How To 
+- [Pricing (work in progress)](https://docs.google.com/document/d/1r4bYbqE35-G9D_vBoyC8EzKaeT7HEefY/edit)
 
 - [Emergency Response for Footlight-CMS Service Failure](https://docs.google.com/document/d/1cybyjjswTXoGaErD5kSYSACRLUXJbt0xJlFRCldJP0c/edit)
 - [Footlight: Backup and emergency restore plans](https://docs.google.com/document/d/1gN9y_mrOY7qZv47OeLNxoSjB8NJX5oeMnDGfY09nuNs/edit#heading=h.stawuovas70h)
