@@ -9,7 +9,18 @@ There is also a test single event (testing only - not using by workflow)
 https://github.com/culturecreates/footlight-aggregator/blob/main/sparql/query-event-uri-v4.sparql
 
 
-## Aggregator Logic
+## Psuedo code
+
+For each source event X and `X sameAs ArtsdataX`:
+- IF neither `?LOD derivedFrom X` and `?LOD sameAs ArtsdataX`  exist in database --> create LODX
+- ELSE IF exists `LODX derivedFrom X` & (LODX is (draft & edited by current user)) --> update LODX
+- ELSE skip
+
+IF event has sub-events:
+- If there is only one sub-event --> remove sub-event
+
+
+## Aggregator Logic Example
 
 ### Datasets
 Source A has Event A1 with triple `A1 sameAs Artsdata1`
@@ -32,4 +43,4 @@ Updates draft LOD1 because there exists `LOD1 derivedFrom A1`.
 
 
 ### Third run loading source B 
-Skips B1 because there is nothing derivedFrom B1 and Artsdata1 is already in CMS.
+Skips B1 because there is nothing derivedFrom B1 but Artsdata1 is already in CMS.
