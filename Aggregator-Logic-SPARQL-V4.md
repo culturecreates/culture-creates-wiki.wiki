@@ -25,7 +25,7 @@ Creates a draft event LOD1 because A1 and Artsdata1 do not exist in CMS.
 
 ### Second run loading source A
 
-Updates draft LOD1 with A1 because `LOD1 derivedFrom A1`.
+Updates draft LOD1 because there exists `LOD1 derivedFrom A1`.
 
 
 ### Third run loading source B 
