@@ -12,8 +12,8 @@ https://github.com/culturecreates/footlight-aggregator/blob/main/sparql/query-ev
 ## Psuedo code
 
 For each source event `<X>` where `<X> sameAs <ArtsdataX>`:
-- IF neither `?LOD derivedFrom <X>` and `?LOD sameAs <ArtsdataX>`  exist in database --> create <LODX>
-- ELSE IF exists `<LODX> derivedFrom <X>` & (<LODX> is (in 'draft' state & edited by current user)) --> update <LODX>
+- IF neither `?LOD derivedFrom <X>` and `?LOD sameAs <ArtsdataX>`  exist in database --> create `<LODX>`
+- ELSE IF exists `<LODX> derivedFrom <X>` & (<LODX> is (in 'draft' state & edited by current user)) --> update `<LODX>`
 - ELSE skip `<X>`
 
 IF event has sub-events:
