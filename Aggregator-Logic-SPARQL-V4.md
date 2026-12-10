@@ -20,6 +20,8 @@ Source B has event B1 with triple `B1 sameAs Artsdata1`
 ### First run loading source A
 
 Creates a draft event LOD1 because A1 and Artsdata1 do not exist in CMS.
+
+Data stored in CMS
     - `LOD1 derivedFrom A1` 
     - `LOD1 sameAs Artsdata1`
 
