@@ -2,7 +2,10 @@
  
 ## SPARQL
 
-Batch events (used by Workflows)
+The SPARQL below is used by each workflow in the [footlight-aggregator](https://github.com/culturecreates/footlight-aggregator) repo to fetch events in small batches from Artsdata. A specific graph is targeted. All type schema:Event having sameAs Artsdata ID and schema:EventSeries having at least one sub-event having Artsdata ID.
+
+New in V4 is the use of external URIs returned in the SPAQL for the events and event-series instead of using Artsdata URIs, since many event series are no longer minted in Artsdata.
+
 https://github.com/culturecreates/footlight-aggregator/blob/main/sparql/query-events-v4.sparql
 
 There is also a test single event (testing only - not using by workflow)
