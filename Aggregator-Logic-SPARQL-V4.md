@@ -28,5 +28,5 @@ Creates a draft event LOD1 because A1 and Artsdata1 do not exist in CMS.
 Updates draft LOD1 with A1 because `LOD1 derivedFrom A1`.
 
 
-### Aggregator loads Source B 
+### Third run loading source B 
 Skips B1 because there is nothing derivedFrom B1 and Artsdata1 is already in CMS.
