@@ -11,7 +11,7 @@ Steps on setting up a new calendar.
     - open invitation link in your web browser
     - follow instructions to create new password, copy password into clipboard (for next step)
     - accept invitation
-7. Add email and password to spreadsheet "Aggregator user credentials" (find link to spreadsheet in "how to" section)
+7. Add email and password to [spreadsheet](https://github.com/culturecreates/culture-creates-wiki/wiki/Aggregator-sources-and-users) "Aggregator user credentials"
 8. OPTIONAL: Create mapping file (copy blank-mapping.json)
 9. Create a workflow (copy any existing workflow).
     - edit the name of the workflow
