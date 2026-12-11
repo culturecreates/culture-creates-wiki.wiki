@@ -1,6 +1,6 @@
 Steps on setting up a new calendar.
 
-1. Login to the CMS Admin and create a new calendar.
+1. Login to the CMS Admin and create a new calendar (if needed).
 2. Pick a graph from Artsdata to load (i.e. http://kg.artsdata.ca/capacoa/artsdata-orion/brantfordsymphony-ca)
 3. Create a new user in CMS admin. 
     - Create an email abrantfordorchestra@culturecreates.com, First name:Aggregator, Last Name: Brantford Symphony, User type: guest. 
