@@ -23,12 +23,3 @@ edit the name of the workflow
 10. Run workflow.
 
 
-
-
-
-
-
-3. Create the aggregator user (link to spreadsheet)
-3. Create a new workflow
-
-
