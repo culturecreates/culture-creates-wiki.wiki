@@ -2,16 +2,14 @@ Welcome to the Culture Creates Wiki!
 
 This is a public Wiki site so please make sure there is nothing risky stored here.
 
-## Sections
+## [Hosting](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview)
 
-- [Hosting](https://github.com/culturecreates/culture-creates-wiki/wiki/Hosting-Overview)
+## [Capacitor](https://github.com/culturecreates/culture-creates-wiki/wiki/Capacitor-Montoring)
 
-- [Capacitor](https://github.com/culturecreates/culture-creates-wiki/wiki/Capacitor-Montoring)
+## [Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-Overview)
 
-- [Footlight](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-Overview)
+## [Artsdata](https://github.com/culturecreates/culture-creates-wiki/wiki/Artsdata-Overview)
 
-- [Artsdata](https://github.com/culturecreates/culture-creates-wiki/wiki/Artsdata-Overview)
+## [Corporate Website](https://github.com/culturecreates/culture-creates-wiki/wiki/Culture-Create-Corporate-Website)
 
-- [Corporate Website](https://github.com/culturecreates/culture-creates-wiki/wiki/Culture-Create-Corporate-Website)
-
-- [Dev-Ops](https://github.com/culturecreates/culture-creates-wiki/wiki/Dev-Ops)
+## [Dev-Ops](https://github.com/culturecreates/culture-creates-wiki/wiki/Dev-Ops)
