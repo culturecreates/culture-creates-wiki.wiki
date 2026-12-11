@@ -18,6 +18,17 @@ This section includes the front-end CMS, the backend Open API and Admin API, the
 ## Scripts
 - [Link or unlink entities between the CMS and Artsdata.](https://github.com/culturecreates/culture-creates-wiki/wiki/Link-or-unlink-entities-between-the-CMS-and-Artsdata-entities).
 
+
+# Footlight Aggregator
+
+This section discusses the Footlight aggregator tool, which facilitates ETL processes from various sources to a Content Management System (CMS).
+
+## How To 
+- [How to view aggregator summary](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-view-aggregator-run-summary)
+- [Footlight aggregator monitors](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-aggregator-monitor)
+- [Footlight aggregator user credentials](https://docs.google.com/spreadsheets/d/11pHkh1YCkxdD_ZtR2zG3k4wW3WN5x0E3uoE0wpTwKvo/edit?gid=0#gid=0)
+
+
 # Footlight Console
 
 This section is about the older Footlight tools: Console front-end, Condenser, and Wringer.
@@ -33,12 +44,3 @@ This section is about the older Footlight tools: Console front-end, Condenser, a
 - How to setup a crawler for an event in Condenser - Part 1 of 2 [screen recording](https://youtu.be/1oEmv1448tA)
 - How to setup a crawler to get all events in Condenser - Part 2 of 2  [screen recording](https://youtu.be/N4dTKFSCUDk)
 
-
-# Footlight Aggregator
-
-This section discusses the Footlight aggregator tool, which facilitates ETL processes from various sources to a Content Management System (CMS).
-
-## How To 
-- [How to view aggregator summary](https://github.com/culturecreates/culture-creates-wiki/wiki/How-to-view-aggregator-run-summary)
-- [Footlight aggregator monitors](https://github.com/culturecreates/culture-creates-wiki/wiki/Footlight-aggregator-monitor)
-- [Footlight aggregator user credentials](https://docs.google.com/spreadsheets/d/11pHkh1YCkxdD_ZtR2zG3k4wW3WN5x0E3uoE0wpTwKvo/edit?gid=0#gid=0)
