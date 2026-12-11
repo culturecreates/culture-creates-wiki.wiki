@@ -23,3 +23,8 @@ edit the name of the workflow
 10. Run workflow.
 
 
+Check in Datadog
+
+https://app.datadoghq.com/logs/livetail?query=&cols=host%2Cservice&messageDisplay=inline&refresh_mode=sliding&storage=driveline&stream_sort=desc&viz=stream&from_ts=1796999753609&to_ts=1797000653609&live=true
+
+
